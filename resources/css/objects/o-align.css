@@ -1,0 +1,40 @@
+/**
+ * =========================================================
+ * Alignment Object
+ * =========================================================
+**/
+
+/* Native Alignments */
+
+.alignleft {
+  @variant xs {
+    @apply float-left mr-s0;
+    max-width: calc(67% - (var(--s0) / 2));
+  }
+}
+
+.alignright {
+  @variant xs {
+    @apply float-right ml-s0;
+    max-width: calc(67% - (var(--s0) / 2));
+  }
+}
+
+.aligncenter {
+  @apply mx-auto;
+}
+
+.alignwide {
+  @apply mx-auto w-auto max-w-(--wide-content-width);
+}
+
+.alignfull {
+  @apply w-auto max-w-[100vw];
+}
+
+.alignwide,
+.alignfull {
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+  transform: translateX(calc(50vw - 50%));
+}

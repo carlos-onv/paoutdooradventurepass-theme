@@ -1,0 +1,16 @@
+/**
+ * =========================================================
+ * Layout > Footer > Banner
+ * =========================================================
+**/
+
+.l-banner--footer { /* .o-wrap */
+  @apply py-s-1;
+
+  .l-banner__tagline {
+    @apply font-display;
+
+    @variant md { @apply translate-y-0.5; }
+    @variant xl { @apply translate-y-1; }
+  }
+}

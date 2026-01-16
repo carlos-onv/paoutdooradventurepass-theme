@@ -1,0 +1,29 @@
+/**
+ * =========================================================
+ * Supplement Component
+ * =========================================================
+**/
+
+.c-supplement {
+  --supplement-gap: var(--s-2);
+  @apply clear-both pt-s-1;
+}
+
+.c-supplement__title {
+  @apply mb-(--supplement-gap);
+  @apply u-uppercased tracking-tighter text-h4;
+  @apply text-purple;
+
+  @variant xs {
+    @apply text-center;
+  }
+
+  a:not(:hover, :focus) {
+    @apply no-underline;
+  }
+}
+
+.c-supplement__content {
+  @apply mb-6 pt-(--supplement-gap) border-t;
+  @apply border-color-edge;
+}

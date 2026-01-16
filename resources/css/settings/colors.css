@@ -1,0 +1,45 @@
+/**
+ * =========================================================
+ * Color Settings
+ * =========================================================
+**/
+
+@theme inline {
+  --color-*: initial;
+}
+
+@theme static {
+  --color-blue: #004282;
+  --color-sky: #99c9f2;
+  --color-forest: #00843e;
+  --color-green: #65c26e;
+  --color-mint: #b2d9b2;
+  --color-yellow: #ffbb25;
+  --color-red: #ec5631;
+  --color-purple: #995799;
+  --color-brown: #85673e;
+
+  --color-black: #000;
+  --color-neutral-950: #0a0a0a;
+  --color-neutral-900: #171717;
+  --color-neutral-800: #262626;
+  --color-neutral-700: #404040; /* brand */
+  --color-neutral-600: #5d5d5d; /* brand */
+  --color-neutral-500: #707070; /* brand */
+  --color-neutral-400: #a3a3a3;
+  --color-neutral-300: #d4d4d4;
+  --color-neutral-200: #e5e5e5;
+  --color-neutral-100: #f5f5f5;
+  --color-neutral-050: #fafafa; /* brand */
+  --color-white: #fff;
+}
+
+@theme inline {
+  --color-color-default: var(--color-neutral-700);
+  --color-color-link: var(--color-purple);
+  --color-color-hover: var(--color-green);
+  --color-color-active: var(--color-forest);
+  --color-color-edge: var(--color-neutral-300);
+  --color-color-divider: var(--color-neutral-500);
+  --color-color-required: var(--color-red);
+}

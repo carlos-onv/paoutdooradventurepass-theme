@@ -1,0 +1,31 @@
+/*
+ * =========================================================
+ * Link Elements
+ * =========================================================
+**/
+
+a:not([class]) {
+  @apply relative;
+  @apply text-color-link;
+  @apply underline;
+  @apply underline-offset-4;
+
+  &:is(:hover, :focus) {
+    @apply text-color-hover;
+  }
+
+  &:active {
+    @apply text-color-active;
+    @apply top-[2px];
+  }
+}
+
+/* Focusable Elements */
+
+:focus-visible {
+  @apply outline-3 outline-offset-0 outline-current;
+}
+
+a:focus-visible {
+  @apply no-underline;
+}

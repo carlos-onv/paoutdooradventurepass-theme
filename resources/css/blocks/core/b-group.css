@@ -1,0 +1,86 @@
+/**
+ * =========================================================
+ * Group Block
+ * =========================================================
+**/
+
+.wp-block-group {
+  --text-color: reset;
+}
+
+/* Non-Flex (Original Group Block) */
+
+.wp-block-group:not(.is-layout-flex) {
+  @apply flow-root;
+
+  > * + * {
+    @apply mt-8;
+  }
+
+  :first-child { margin-top: 0 !important; }
+  :last-child { margin-bottom: 0 !important; }
+
+  > h2:first-child,
+  > h3:first-child,
+  > .wp-block-image:first-child + h2,
+  > .wp-block-image:first-child + h3 {
+    margin-bottom: calc(var(--baseline) * 0.25rem);
+    margin-top: calc(var(--baseline) * 0.25rem);
+  }
+
+  h1, h2, h3, h4, h5, h6,
+  p, ol, ul,
+  .wp-block-buttons {
+    @apply mx-auto max-w-(--content-width);
+  }
+}
+
+/* Has Background */
+
+.wp-block-group.has-background {
+  @apply p-(--block-padding-text);
+}
+
+/* Has Features */
+
+.wp-block-group.is-layout-flow:has(> .wp-block-feature) {
+  @apply p-6 pt-s0;
+
+  @variant sm {
+    @apply relative;
+    @apply grid gap-x-s1 gap-y-s0 pb-0 mb-s0;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  &::before {
+    @variant sm {
+      @apply absolute left-1/2 inset-y-4 content-[''];
+      @apply w-px;
+      @apply bg-mint/30;
+    }
+  }
+
+  .b-feature {
+    @variant sm {
+      @apply mt-0;
+    }
+  }
+}
+
+/* Stacked (e.g. Sidebar Widget) */
+
+.wp-block-group.is-vertical:has(> .wp-block-feature) {
+  @apply relative;
+  @apply gap-y-s-1;
+
+  .wp-block-feature:not(:first-child) {
+    @apply pt-s-1;
+    @apply border-t border-mint/60;
+  }
+}
+
+/* Flush */
+
+.wp-block-group.is-style-flush {
+  margin-bottom: calc(-1 * var(--block-margin)) !important;
+}

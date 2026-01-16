@@ -1,0 +1,91 @@
+/**
+ * =========================================================
+ * Columns Block
+ * =========================================================
+**/
+
+.wp-block-columns {
+  @apply box-border;
+  @apply flex flex-wrap! content-normal!;
+
+  @variant wp {
+    @apply flex-nowrap!;
+  }
+
+  &:where(.is-layout-flex) {
+    @apply gap-s0;
+  }
+}
+
+.wp-block-column {
+  @apply min-w-0 grow break-normal break-words;
+}
+
+/* Aligned Top */
+
+.wp-block-columns.are-vertically-aligned-top {
+  @apply items-start;
+}
+
+.wp-block-column.is-vertically-aligned-top {
+  @apply w-full self-start;
+}
+
+/* Aligned Center */
+
+.wp-block-columns.are-vertically-aligned-center {
+  @apply items-center;
+}
+
+.wp-block-column.is-vertically-aligned-center {
+  @apply w-full self-center;
+}
+
+/* Aligned Bottom */
+
+.wp-block-columns.are-vertically-aligned-bottom {
+  @apply items-end;
+}
+
+.wp-block-column.is-vertically-aligned-bottom {
+  @apply w-full self-end;
+}
+
+/* Aligned Stretch */
+
+.wp-block-column.is-vertically-aligned-stretch {
+  @apply self-stretch;
+}
+
+/* Stacked on Mobile */
+
+.wp-block-columns:not(.is-not-stacked-on-mobile) {
+  > .wp-block-column {
+    @media (width < 781px) { @apply basis-full!; }
+    @media (width >= 782px) { @apply basis-0 grow; }
+  }
+
+  > .wp-block-column[style*="flex-basis"] {
+    @media (width >= 782px) { @apply grow-0; }
+  }
+}
+
+/* Not Stacked on Mobile */
+
+.wp-block-columns.is-not-stacked-on-mobile {
+  @apply flex-nowrap!;
+
+  > .wp-block-column {
+    @apply basis-0 grow;
+  }
+
+  > .wp-block-column[style*="flex-basis"] {
+    @apply grow-0;
+  }
+}
+
+/* Has Background */
+
+:where(.wp-block-columns.has-background) {
+  @apply p-(--block-padding-text);
+}

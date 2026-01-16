@@ -1,0 +1,75 @@
+/**
+ * =========================================================
+ * Quote Block
+ * =========================================================
+**/
+
+.wp-block-quote {
+  @apply clear-both;
+  @apply p-(--block-padding-text) pb-s1;
+  @apply bg-neutral-100;
+  @apply border border-color-edge;
+  @apply rounded-xl;
+
+  > :first-child {
+    @apply relative;
+    @apply mt-0 pt-[4em];
+
+    &::before {
+      @apply absolute top-0 left-0 z-0;
+      @apply block;
+      @apply font-display text-[7em] font-normal;
+      @apply opacity-33;
+      content: "\201C";
+      height: 4rem;
+      line-height: 0.95;
+    }
+  }
+
+  p {
+    @apply text-wp-lg text-left text-balance;
+
+    &:last-of-type::after {
+      content: "\201D";
+    }
+  }
+
+  cite {
+    @apply block;
+    @apply text-base text-right not-italic font-semibold;
+    @apply text-balance;
+
+    &::before {
+      content: '— ';
+    }
+  }
+}
+
+/* Has Background Color */
+
+.wp-block-quote.has-background:not(.has-white-background-color) {
+  @apply border-0;
+}
+
+/* Aligned */
+
+.wp-block-quote.alignleft,
+.wp-block-quote.alignright {
+  @variant xs {
+    @apply mx-0 max-w-none;
+  }
+}
+
+.wp-block-quote.alignleft {
+  @variant sm {
+    @apply float-left mr-s0;
+    max-width: calc(50% - (var(--s0) / 2));
+  }
+}
+
+.wp-block-quote.alignright {
+  @variant sm {
+    @apply float-right ml-s0;
+    max-width: calc(50% - (var(--s0) / 2));
+  }
+}

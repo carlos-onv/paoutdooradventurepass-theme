@@ -1,0 +1,48 @@
+/**
+ * =========================================================
+ * Image Block
+ * ---------------------------------------------------------
+ * @see o-align
+ * =========================================================
+**/
+
+.wp-block-image {
+  &.alignleft,
+  &.alignright,
+  &.alignwide,
+  &.alignfull {
+    img {
+      @apply w-full h-auto;
+    }
+  }
+
+  &.aligncenter {
+    img {
+      @apply mx-auto;
+    }
+  }
+}
+
+/* Resized */
+
+.wp-block-image.is-resized {
+  img {
+    @apply h-auto!;
+  }
+}
+
+/* Rounded */
+
+.wp-block-image.is-style-rounded {
+  img {
+    @apply rounded-full;
+  }
+}
+
+/* Flush 'next' elements with top of aligned images. */
+.wp-block-image.alignleft,
+.wp-block-image.alignright {
+  + * {
+    @apply mt-0;
+  }
+}

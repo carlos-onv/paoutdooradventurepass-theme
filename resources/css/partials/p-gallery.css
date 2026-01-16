@@ -1,0 +1,67 @@
+/**
+ * =========================================================
+ * Gallery Partial
+ * =========================================================
+**/
+
+.p-gallery {
+  @apply grid gap-4 pt-2 pb-6;
+  grid-template-columns: 1fr 1fr;
+
+  @variant sm {
+    @apply pt-0;
+    grid-template-columns: auto var(--sidebar-width);
+    grid-template-rows: 1fr 1fr;
+  }
+
+  @variant lg {
+    @apply pb-0;
+  }
+}
+
+.p-gallery__frame {
+  @apply relative;
+  @apply aspect-video;
+  @apply p-4 overflow-hidden;
+  @apply bg-sky;
+
+  @variant sm {
+    @apply aspect-auto;
+  }
+}
+
+.p-gallery__image {
+  @apply absolute inset-0 size-full object-cover;
+  @apply transition duration-500;
+}
+
+.p-gallery__frame:first-child {
+  grid-column: span 2;
+
+  @variant sm {
+    @apply aspect-[5/3];
+    grid-row: span 2;
+    grid-column: auto;
+  }
+}
+
+/* Hide all images after the first 3: */
+.p-gallery__frame:nth-child(n + 4) {
+  @apply hidden;
+}
+
+/* Hover / Focus States */
+
+.p-gallery__frame:is(:hover, :focus) .p-gallery__image {
+  @apply scale-102;
+}
+
+.p-gallery__frame:first-child:is(:hover, :focus) .p-gallery__image {
+  @apply scale-101;
+}
+
+/* Keyboard Focus States */
+
+.p-gallery__frame:focus-visible {
+  @apply outline-blue outline-offset-3;
+}

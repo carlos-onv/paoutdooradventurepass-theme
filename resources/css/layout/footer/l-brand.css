@@ -1,0 +1,25 @@
+/**
+ * =========================================================
+ * Layout > Footer > Secondary > Brand
+ * =========================================================
+**/
+
+.l-brand--footer {
+  @apply flex flex-col gap-s-1 mx-auto max-w-3xs;
+
+  @variant lg {
+    @apply mx-0 max-w-none;
+  }
+
+  .l-brand__logo {
+    @apply w-full h-auto pr-1;
+
+    @variant md {
+      @apply -mt-4 pr-2;
+    }
+  }
+
+  .l-brand__tagline {
+    @apply w-full h-auto;
+  }
+}

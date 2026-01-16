@@ -1,0 +1,45 @@
+/**
+ * =========================================================
+ * Choose... View
+ * =========================================================
+**/
+
+.slug-choose {
+
+  /* First Columns Block */
+
+  .wp-block-cover + .wp-block-columns {
+    @apply items-start w-auto max-w-[1280px];
+    margin-block: calc(-1 * var(--block-margin)) !important;
+    margin-inline: calc(50% - 50vw);
+    transform: translateX(calc(50vw - 50%));
+
+    @variant xs {
+      width: calc(100vw - --spacing(12));
+    }
+
+    > .wp-block-column {
+      @apply px-s0! py-s-2;
+    }
+
+    h2.is-style-italic {
+      @apply mt-[0.4em];
+    }
+  }
+
+  /* Map Container */
+
+  .wp-block-group.alignfull.has-sky-background-color {
+    @apply px-s0 py-s-2;
+
+    .wp-block-heading {
+      @apply m-0 py-s-2;
+      @apply w-auto max-w-[1280px] mx-auto;
+    }
+
+    #wpsl-wrap {
+      @apply mt-0 max-w-[1280px] mx-auto;
+    }
+  }
+
+}

@@ -1,0 +1,38 @@
+/**
+ * =========================================================
+ * Admin Color Scheme Stylesheet
+ * =========================================================
+**/
+
+@import "tailwindcss/theme.css" layer(theme);
+@import 'wp-admin-scheme-oklch/admin.css';
+@import './settings/colors.css';
+
+#wpadminbar,
+#adminmenumain {
+  --text-color: var(--color-white);
+  --base-color: #00386e;
+  --icon-color: var(--color-sky);
+  --highlight-color: var(--color-yellow);
+  --notification-color: var(--color-yellow);
+
+  --menu-bubble-text: var(--color-blue);
+  --menu-highlight-text: var(--color-yellow);
+  --menu-highlight-icon: var(--color-yellow);
+  --menu-submenu-focus-text: var(--color-yellow);
+
+  --menu-current-text: var(--color-blue);
+  --menu-current-icon: var(--color-blue);
+
+  .ab-item .ab-icon,
+  .ab-item::before,
+  .menu-top .wp-menu-image {
+    opacity: 1;
+  }
+
+  .ab-item:is(:hover, :focus) .ab-icon,
+  .ab-item:is(:hover, :focus)::before,
+  .menu-top:is(:hover, :focus) .wp-menu-image {
+    opacity: 1;
+  }
+}

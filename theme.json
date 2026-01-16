@@ -1,0 +1,72 @@
+{
+  "__preprocessed__": "This file is used to build the theme.json file in the `public/build/assets` directory. The built artifact includes Tailwind's colors, fonts, and font sizes.",
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "background": {
+      "backgroundImage": true
+    },
+    "color": {
+      "custom": false,
+      "customDuotone": false,
+      "customGradient": false,
+      "defaultDuotone": false,
+      "defaultGradients": false,
+      "defaultPalette": false,
+      "duotone": [],
+      "text": true,
+      "background": true
+    },
+    "custom": {},
+    "layout": {
+      "contentSize": "64rem",
+      "wideSize": "1280px"
+    },
+    "spacing": {
+      "margin": false,
+      "padding": false,
+      "units": ["px", "%", "em", "rem", "vw", "vh"]
+    },
+    "typography": {
+      "customFontSize": false,
+      "dropCap": false,
+      "fontStyle": false,
+      "fontWeight": false,
+      "letterSpacing": false,
+      "lineHeight": false,
+      "textDecoration": false,
+      "textTransform": false,
+      "fontSizes": [
+        {
+          "name": "Small",
+          "slug": "small",
+          "size": "var(--fs-wp-sm)"
+        },
+        {
+          "name": "Normal",
+          "slug": "normal",
+          "size": "var(--fs-p)"
+        },
+        {
+          "name": "Large",
+          "slug": "large",
+          "size": "var(--fs-wp-lg)"
+        },
+        {
+          "name": "X-Large",
+          "slug": "xlarge",
+          "size": "var(--fs-wp-xl)"
+        }
+      ]
+    }
+  },
+  "styles": {
+    "spacing": {
+      "blockGap": "1.5rem",
+      "padding": {
+        "left": "1.5rem",
+        "right": "1.5rem"
+      }
+    }
+  }
+}

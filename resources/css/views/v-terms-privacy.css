@@ -1,0 +1,20 @@
+/**
+ * =========================================================
+ * Terms & Privacy Views
+ * =========================================================
+**/
+
+.slug-privacy,
+.slug-terms {
+  .l-content {
+     h3 {
+      @apply font-text font-bold tracking-normal;
+      @apply text-neutral-600;
+    }
+
+     h4 {
+      @apply font-text font-bold tracking-normal;
+      @apply text-p text-forest;
+    }
+  }
+}

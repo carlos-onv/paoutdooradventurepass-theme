@@ -1,0 +1,117 @@
+/**
+ * =========================================================
+ * Table Block
+ * ---------------------------------------------------------
+ * Expects WP's block styles to be disabled.
+ * =========================================================
+**/
+
+.wp-block-table {
+  /* handle overflow for small screens: */
+  @variant max-md {
+    max-width: calc(100vw - var(--s2)) !important;
+    @apply overflow-x-auto;
+  }
+
+  table {
+    --stripe-color: var(--color-neutral-200);
+    --footer-color: var(--color-neutral-300);
+    @apply border-collapse w-full text-left;
+    @apply text-color-default;
+    @apply border border-neutral-700;
+    background-color: var(--bg-color, #fff) !important;
+  }
+
+  /* Cells */
+
+  th,
+  td {
+    @apply px-3 py-2;
+  }
+
+  /* horizontal inside borders: */
+  tr:nth-child(n+1) {
+    @apply border-t border-neutral-700;
+  }
+
+  /* vertical inside borders: */
+  tr > :nth-child(n+1) {
+    @apply border-l border-neutral-700;
+  }
+
+  /* Header */
+
+  thead {
+    @apply border-0;
+
+    tr:first-child th {
+      @apply bg-neutral-700 text-white;
+    }
+
+    tr:last-child:not(:first-child) th {
+      @apply bg-neutral-100 text-color-default;
+    }
+
+    th {
+      @apply align-bottom font-normal;
+    }
+  }
+
+  /* Footer */
+
+  tfoot {
+    @apply bg-(--footer-color) border-0 font-bold;
+  }
+
+  /* Caption */
+
+  .wp-element-caption {
+    @apply pt-1 pl-2.5;
+  }
+}
+
+/* Fixed */
+
+.wp-block-table .has-fixed-layout {
+  @apply table-fixed w-full;
+
+  td,
+  th {
+    overflow-wrap: break-word;
+  }
+}
+
+/* Stripes */
+
+.wp-block-table.is-style-stripes {
+  table {
+    @apply border-0;
+  }
+
+  tbody tr:nth-child(odd) {
+    @apply bg-(--stripe-color);
+  }
+
+  /* no inside borders: */
+  tr:nth-child(n+1),
+  tr > :nth-child(n+1) {
+    @apply border-0;
+  }
+}
+
+/* Ruled */
+
+.wp-block-table.is-style-ruled {
+  table {
+    @apply border-0 border-b border-neutral-200;
+  }
+
+  tr {
+    @apply border-t border-neutral-200;
+  }
+
+  th,
+  td {
+    @apply border-0!;
+  }
+}

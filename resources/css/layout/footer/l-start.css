@@ -1,0 +1,115 @@
+/**
+ * =========================================================
+ * Layout > Footer > Primary > Start
+ * =========================================================
+**/
+
+.l-start { /* .o-wrap */
+  @apply text-blue;
+    @apply grid gap-s-0;
+  grid-template-areas:
+    'deal'
+    'phrases'
+    'appeal'
+    'action'
+  ;
+
+  @variant sm {
+    @apply grid gap-s-0;
+    grid-template:
+      'deal phrases'
+      'deal appeal'
+      'deal action'
+      / 2fr 3fr;
+  }
+
+  @variant xl {
+    grid-template-columns: 4fr 5fr;
+  }
+}
+
+.l-start__deal {
+  grid-area: deal;
+  @apply flex justify-center;
+
+  @variant md {
+    @apply justify-end;
+  }
+}
+
+.l-start__price {
+  @apply -ml-[0.45em];
+
+  @variant sm {
+    @apply ml-0;
+  }
+
+  @variant md { font-size: 10.5rem; }
+  @variant lg { font-size: 12rem; }
+  @variant xl { font-size: 18.75rem; }
+}
+
+.l-start__phrases {
+  @apply flex flex-col gap-[1.25em];
+  grid-area: phrases;
+}
+
+.l-start__phrase {
+  @apply font-display text-2xl/[1.1] -tracking-[0.0625em];
+  @apply text-center;
+
+  @variant sm {
+    @apply text-left;
+  }
+
+  @variant sm { @apply text-3xl/[1.1]; }
+  @variant md { @apply text-4xl/[1.1]; }
+  @variant lg { @apply text-5xl/[1.1]; }
+}
+
+.l-start__appeal {
+  @apply text-2xl/tight font-semibold italic;
+  @apply text-center text-balance antialiased;
+  grid-area: appeal;
+
+  @variant sm {
+    @apply text-[2.125rem]/tight text-left;
+  }
+}
+
+.l-start__action {
+  @apply flex-center gap-8;
+  grid-area: action;
+
+  @variant sm {
+    @apply justify-start;
+  }
+}
+
+.l-start__link {
+  @apply px-[0.75rem] py-[0.5rem];
+  @apply bg-purple text-white;
+  @apply text-xl/none;
+  @apply transition;
+
+  @variant xs { @apply text-2xl; }
+  @variant md { @apply text-3xl; }
+}
+
+.l-start__pin {
+  @apply hidden;
+
+  @variant sm {
+    @apply block w-10;
+    @apply fill-red stroke-white;
+  }
+
+  @variant xs { @apply w-12; }
+  @variant md { @apply w-15; }
+}
+
+/* Hover / Focus States */
+
+.l-start__link:is(:hover, :focus) {
+  @apply bg-blue;
+}

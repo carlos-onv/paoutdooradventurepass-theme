@@ -1,0 +1,23 @@
+/**
+ * =========================================================
+ * Page Header Component
+ * =========================================================
+**/
+
+.c-page-header {
+  @apply w-full mx-auto max-w-(--content-width);
+  @apply font-display text-[2rem]/[1.1] text-forest;
+  @apply text-pretty;
+
+  @variant md { @apply text-[3rem]/[1.1]; }
+  @variant lg { @apply text-[3.5rem]/[1.1]; }
+
+  strong {
+    @apply text-blue;
+  }
+}
+
+.c-page-header--small {
+  @apply mb-s0 max-w-none;
+  @apply text-[2.5rem]/[1.1] text-center text-balance;
+}

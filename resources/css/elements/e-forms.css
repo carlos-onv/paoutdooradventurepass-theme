@@ -1,0 +1,27 @@
+/*
+ * =========================================================
+ * Form Elements
+ * =========================================================
+**/
+
+input,
+optgroup,
+select,
+textarea {
+  @apply font-text;
+}
+
+input,
+select,
+textarea {
+  @apply p-3;
+  @apply border border-color-edge rounded;
+
+  &:focus {
+    @apply border-blue;
+  }
+}
+
+[placeholder] {
+  @apply text-ellipsis;
+}

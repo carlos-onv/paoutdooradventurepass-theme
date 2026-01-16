@@ -1,0 +1,19 @@
+/**
+ * =========================================================
+ * Eyebrow Block
+ * =========================================================
+**/
+
+.b-eyebrow {
+  @apply flex flex-col items-center gap-3;
+}
+
+.b-eyebrow__icon {
+  @apply w-15 fill-yellow;
+}
+
+.b-eyebrow__title {
+  @apply m-0;
+  @apply text-center tracking-normal leading-[1.2] text-yellow!;
+  font-size: clamp(14px, calc(0.875rem + ((1vw - 4.8px) * 1.25)), 24px);
+}

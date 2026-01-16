@@ -1,0 +1,154 @@
+/**
+ * =========================================================
+ * Editor Stylesheet
+ * =========================================================
+**/
+
+@import "tailwindcss" theme(static);
+
+@import './settings/breakpoints.css';
+@import './settings/colors.css';
+@import './settings/dimensions.css';
+@import './settings/typography.css';
+
+/* Editor Title */
+
+.edit-post-visual-editor__post-title-wrapper {
+  @apply mt-0! py-8 px-s0;
+  @apply bg-white;
+  @apply border-b border-neutral-200;
+
+  .editor-post-title.editor-post-title {
+    @apply mx-auto my-0 max-w-(--content-width);
+    @apply font-display text-5xl;
+    @apply text-forest;
+
+    &:focus {
+      @apply font-text font-bold tracking-normal;
+    }
+  }
+}
+
+/* Editor Body */
+
+@import './components/c-button.css';
+
+.editor-styles-wrapper.editor-styles-wrapper {
+  @apply flex flex-col p-0;
+
+  /* remove huge gap below content: */
+  &::after {
+    @apply h-auto;
+  }
+
+  /* mimic `body` styles: */
+  @apply font-text text-p;
+  @apply text-color-default subpixel-antialiased;
+
+  /* Add padding to editor [o-align] */
+  .is-root-container {
+    @apply flex-1 mx-auto p-s0 pb-s1 w-full max-w-[1280px];
+    @apply overflow-x-hidden;
+    @apply shadow-2xl shadow-black/10;
+
+    > :not(
+        [class*=" align"], [class^="align"],
+        [class*=" o-align"], [class^="o-align"]
+      ) {
+      @apply mx-auto max-w-(--content-width);
+    }
+  }
+
+  /* Elements */
+
+  @import './elements/e-headings.css';
+  @import './elements/e-links.css';
+  @import './elements/e-shared.css';
+
+  .wp-block-heading.is-selected {
+    @apply font-text font-bold tracking-normal;
+  }
+
+  /* Objects */
+
+  @import './objects/o-align.css';
+  @import './objects/o-grid.css';
+  @import './objects/o-sidebar.css';
+  @import './objects/o-wrap.css';
+
+  /* Components */
+
+  @import './components/c-category-cards.css';
+
+  .text-fit {
+    @apply text-7xl;
+
+    .text-fit { @apply block text-center; }
+    [aria-hidden] { @apply hidden; }
+  }
+
+  /* Blocks */
+
+  @import './blocks/core/b-paragraph.css';
+  @import './blocks/core/b-heading.css';
+  @import './blocks/core/b-list.css';
+  @import './blocks/core/b-quote.css';
+  @import './blocks/core/b-details.css';
+  @import './blocks/core/b-pullquote.css';
+  @import './blocks/core/b-table.css';
+
+  @import './blocks/core/b-image.css';
+  @import './blocks/core/b-gallery.css';
+  @import './blocks/core/b-cover.css';
+  @import './blocks/core/b-file.css';
+
+  @import './blocks/core/b-buttons.css';
+  @import './blocks/core/b-group.css';
+
+  @import './blocks/b-adventures.css';
+  @import './blocks/b-carousel.css';
+  @import './blocks/b-curated.css';
+  @import './blocks/b-eyebrow.css';
+  @import './blocks/b-feature.css';
+  @import './blocks/b-hero.css';
+  @import './blocks/b-mail-chimp.css';
+  @import './blocks/b-perks.css';
+  @import './blocks/b-step.css';
+  @import './blocks/b-tagline.css';
+
+  /* Patch: fix for tall buttons in editor */
+  .wp-block-button__link {
+    @apply h-auto!;
+  }
+
+  /* Patch: fix carousel block */
+  .f-carousel__viewport {
+    --track: var(--color-blue);
+    --handle: var(--color-yellow);
+    @apply flex overflow-x-scroll;
+    height: clamp(200px, 33vh, 320px);
+
+    &::-webkit-scrollbar {
+      height: 1rem;
+    }
+
+    &::-webkit-scrollbar-track {
+      background-color: var(--track);
+    }
+
+    &::-webkit-scrollbar-thumb {
+      background-color: var(--track);
+      background-image: linear-gradient(
+        var(--track) 0,
+        var(--track) 0.25rem,
+        var(--handle) 0.25rem,
+        var(--handle) 0.75rem,
+        var(--track) 0.75rem
+      );
+    }
+  }
+
+}
+
+@import './utilities/u-helpers.css';
+@import './utilities/u-text.css';

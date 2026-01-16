@@ -1,0 +1,21 @@
+/**
+ * =========================================================
+ * Layout > Footer > Conclusion > Social
+ * =========================================================
+**/
+
+.l-social {
+  @apply flex gap-8;
+
+  @variant sm {
+    @apply gap-6;
+  }
+}
+
+.l-social__icon {
+  @apply size-9 fill-white;
+
+  @variant sm {
+    @apply size-6;
+  }
+}

@@ -1,0 +1,18 @@
+/*
+ * =========================================================
+ * Shared Elements
+ * =========================================================
+**/
+
+[id] {
+  scroll-margin-top: 2ex;
+}
+
+figcaption {
+  @apply mt-s-4;
+  @apply text-sm italic text-center;
+}
+
+::selection {
+  @apply bg-yellow;
+}

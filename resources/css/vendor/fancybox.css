@@ -1,0 +1,25 @@
+/**
+ * =========================================================
+ * Fancybox / Vendor Overrides
+ * =========================================================
+**/
+
+.fancybox__container {
+  @apply top-(--admin-bar-height);
+
+  &:focus-visible {
+    @apply outline-none;
+  }
+}
+
+.fancybox__backdrop {
+  @apply bg-[#00284F]/90;
+  @apply backdrop-blur-md;
+}
+
+.f-button,
+.f-button.is-prev,
+.f-button.is-next {
+  --f-button-bg: rgba(0, 40, 79, 0.75);
+  --f-button-hover-bg: #00284F;
+}

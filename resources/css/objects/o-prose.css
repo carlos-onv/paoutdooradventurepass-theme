@@ -1,0 +1,114 @@
+/**
+ * =========================================================
+ * Prose Object
+ * ---------------------------------------------------------
+ * Makes content areas comfortable to read by establishing
+ * spacing relationships among headings and body text.
+ * =========================================================
+**/
+
+.o-prose,
+.is-root-container {
+
+  /* Tokens */
+
+  --vr: calc(var(--baseline) * 0.875rem);
+
+  --h1-color: var(--color-primary-500);
+  --h2-color: var(--color-forest);
+  --h3-color: var(--color-forest);
+  --h4-color: var(--color-neutral-600);
+
+  /* Headings */
+
+  :where(
+    h2, .h2, .has-h-2-font-size,
+    h3, .h3, .has-h-3-font-size,
+    h4, .h4, .has-h-4-font-size,
+    h5, .h5, .has-h-5-font-size
+  ):not(:where([class~='not-prose'] *)) {
+    @apply mt-(--vr);
+    @apply text-pretty;
+    margin-bottom: calc(var(--vr) * -0.25);
+  }
+
+  /* Common */
+
+  :where(p, ol, ul):not(:where([class~='not-prose'] *)) {
+    @apply my-(--vr);
+  }
+
+  :where(p, ol, ul).has-background {
+    margin-block: var(--block-padding-y);
+  }
+
+  /* Lists */
+
+  :where(ol, ul):not(:where([class~='not-prose'] *)) {
+    padding-left: calc(var(--block-padding) / 2);
+  }
+
+  :where(ol):not(:where([class~='not-prose'] *)) {
+    @apply list-decimal;
+  }
+
+  :where(ul):not(:where([class~='not-prose'] *)) {
+    @apply list-disc;
+  }
+
+  :where(li):not(:where([class~='not-prose'] *)) {
+    margin-left: calc(var(--block-padding) / 2);
+  }
+
+  /* Nested Lists */
+  :where(li > ol, li > ul):not(:where([class~='not-prose'] *)) {
+    @apply my-0;
+  }
+
+  /*  Links */
+
+  :where(a):not(:where([class~='not-prose'] *)) {
+    @apply underline;
+  }
+
+  /* Blocks */
+
+  > [class*=' wp-block'],
+  > [class^='wp-block'] {
+    &:not(
+      .wp-block-paragraph,
+      .wp-block-heading,
+      .wp-block-list
+    ) {
+      @apply my-(--block-margin);
+    }
+
+    &.alignleft,
+    &.alignright {
+      @apply mt-2 mb-(--vr);
+    }
+  }
+
+  /* Headings after Blocks */
+
+  :where(div, ol, ul, p:not(.h2, .h3, .h4, .h5), figure):not(:where([class~='not-prose'] *)) {
+    + :where(h2, .h2, .has-h-2-font-size) { margin-top: calc(var(--vr) * 2.25); }
+    + :where(h3, .h3, .has-h-3-font-size) { margin-top: calc(var(--vr) * 1.75); }
+    + :where(h4, .h4, .has-h-4-font-size) { margin-top: calc(var(--vr) * 1.375); }
+  }
+
+  /* Blocks after Headings */
+
+  :where(
+    h2, .h2, .has-h-2-font-size,
+    h3, .h3, .has-h-3-font-size,
+    h4, .h4, .has-h-4-font-size,
+    h5, .h5, .has-h-5-font-size
+  ):not(:where([class~='not-prose'] *)) + :where(
+    .alignleft,
+    .alignright
+  ) {
+    @apply !mt-(--block-margin);
+  }
+
+}

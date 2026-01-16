@@ -1,0 +1,16 @@
+/**
+ * =========================================================
+ * Layout > Body
+ * =========================================================
+**/
+
+.l-body { /* .o-wrap */
+  --body-padding: var(--s0);
+  @apply px-(--body-padding) py-s0;
+  @apply bg-white;
+
+  @variant xs {
+    --body-padding: var(--s1);
+    @apply rounded-t-xl;
+  }
+}

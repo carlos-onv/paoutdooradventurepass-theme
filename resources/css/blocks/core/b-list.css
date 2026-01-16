@@ -1,0 +1,68 @@
+/**
+ * =========================================================
+ * List Block
+ * =========================================================
+**/
+
+.wp-block-list {
+  padding-left: calc(var(--block-padding) / 2);
+
+  > li {
+    margin-left: calc(var(--block-padding) / 2);
+  }
+}
+
+/* Has Background */
+
+ol.has-background,
+ul.has-background {
+  @apply p-(--block-padding-text);
+
+  > li {
+    @apply ml-0;
+  }
+
+  > li:first-child {
+    @apply mt-0;
+  }
+
+  > li:last-child {
+    @apply mb-0;
+  }
+}
+
+/* Columns */
+
+.is-style-2-col,
+.is-style-2-col-expanded {
+  column-gap: var(--block-padding);
+  columns: 2 200px;
+}
+
+.is-style-3-col,
+.is-style-3-col-expanded {
+  column-gap: var(--block-padding);
+  columns: 3 200px;
+}
+
+.is-style-expanded,
+.is-style-2-col-expanded,
+.is-style-3-col-expanded {
+  > li,
+  > li > ol,
+  > li > ul {
+    @apply my-(--vr);
+  }
+}
+
+.is-style-2-col-expanded,
+.is-style-3-col-expanded {
+  > li {
+    @apply text-pretty;
+    break-inside: avoid;
+  }
+
+  > li:first-child {
+    @apply mt-0;
+  }
+}

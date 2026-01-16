@@ -1,0 +1,105 @@
+/**
+ * =========================================================
+ * Hero Block
+ * =========================================================
+**/
+
+.b-hero {
+  @variant xs {
+    @apply px-6;
+  }
+}
+
+.b-hero__wrap {
+  @apply flex flex-col-reverse mx-auto max-w-[1280px];
+  @apply bg-white;
+
+  @variant xs {
+    @apply rounded-t-xl overflow-hidden;
+  }
+
+  @variant md {
+    @apply flex-row;
+  }
+}
+
+.b-hero__text {
+  @apply relative z-10;
+  @apply flex flex-col items-center p-s0 pb-s1 gap-x-s-1;
+  @apply text-center;
+
+  @variant md {
+    @apply items-start pb-s0 w-1/2;
+    @apply text-left;
+  }
+
+  @variant lg {
+    @apply flex-row flex-wrap justify-start gap-x-12;
+  }
+}
+
+.b-hero__title {
+  @apply flex flex-col gap-[0.6em] w-full;
+  @apply text-2xl/[1] text-forest;
+
+  @variant md { @apply text-4xl/[1]; }
+  @variant xl { @apply text-5xl/[1]; }
+}
+
+.b-hero__line {
+  @apply block;
+}
+
+.b-hero__summary {
+  @apply w-full;
+  @apply text-lg text-neutral-600;
+  @apply text-balance;
+
+  @variant md { @apply text-xl; }
+  @variant xl { @apply text-2xl; }
+}
+
+.b-hero__price {
+  @apply mt-3;
+  @apply text-blue;
+  font-size: 6rem;
+
+  @variant md {
+    @apply mt-0;
+  }
+
+  @variant sm { font-size: 7rem; }
+  @variant xl { font-size: 8rem; }
+}
+
+.b-hero__button {
+  @apply bg-purple text-white;
+}
+
+.b-hero__media {
+  @apply relative;
+  @apply aspect-[3/2];
+  @apply w-full;
+  @apply bg-neutral-100;
+
+  @variant md {
+    @apply aspect-auto flex-1 -ml-12;
+  }
+
+  &::before {
+    @variant md {
+      @apply absolute inset-y-0 z-1 left-0 w-32 content-[''];
+      @apply bg-gradient-to-r from-white to-white/0;
+    }
+  }
+}
+
+.b-hero__image {
+  @apply absolute inset-0 size-full object-cover;
+}
+
+/* Hover / Focus States */
+
+.b-hero__button:is(:hover, :focus) {
+  @apply bg-blue;
+}

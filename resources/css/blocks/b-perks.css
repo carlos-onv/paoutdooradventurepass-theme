@@ -1,0 +1,139 @@
+/**
+ * =========================================================
+ * Perks Block
+ * =========================================================
+**/
+
+.b-perks {
+  @apply relative;
+  @apply flex flex-col gap-6 pt-s0 px-6;
+  @apply overflow-visible;
+
+  @variant xs { max-width: calc(100vw - --spacing(12)); }
+  @variant sm { max-width: calc(100vw - --spacing(24)); }
+  @variant md { max-width: calc(100vw - --spacing(36)); }
+
+  @variant lg {
+    @apply gap-0 px-0;
+  }
+
+  @variant xl {
+    @apply max-w-(--wide-content-width);
+  }
+}
+
+.b-perk {
+  @apply flex flex-col items-center;
+
+  @variant sm {
+    @apply flex-row gap-s-0;
+  }
+
+  + .b-perk {
+    @apply -mt-s-2;
+  }
+}
+
+.b-perk__media {
+  @apply relative aspect-square;
+  @apply border-8 border-yellow;
+  @apply rounded-full overflow-hidden;
+  width: clamp(150px, 50%, 300px);
+
+  @variant sm {
+    @apply self-start;
+    @apply border-10;
+  }
+}
+
+.b-perk__image {
+  @apply absolute inset-0 size-full object-cover;
+}
+
+.b-perk__text {
+  @apply flex-1 py-s-1 max-w-[48ch];
+  @apply text-center;
+
+  @variant sm {
+    @apply text-left;
+  }
+}
+
+.b-perk__title {
+  @apply m-0 mb-s-3;
+  @apply text-xl/[1.2] text-forest text-balance;
+
+  @variant sm {
+    @apply text-2xl/[1.2];
+  }
+}
+
+.b-perk__summary {
+  @apply mb-2;
+  @apply text-pretty;
+}
+
+.b-perks__footer {
+  @apply relative -z-1;
+  @apply pb-[2vw];
+  @apply text-center;
+}
+
+.b-perks__sun {
+  @apply absolute top-full left-1/2;
+  @apply w-[80vw] max-w-[960px] aspect-square;
+  @apply bg-gradient-to-b from-yellow to-yellow/0 to-75%;
+  @apply rounded-full;
+  transform: translate(-50%, 0);
+  transition: transform 0.1s linear;
+  will-change: transform;
+}
+
+.b-perks__button {
+  @apply relative;
+  @apply mx-auto mb-[12vw];
+  @apply bg-purple text-white;
+  @apply text-balance;
+
+  @variant sm {
+    @apply mb-0;
+  }
+}
+
+.b-perks__spacer {
+  height: calc(16vw + 60px); /* was 12vw */
+}
+
+.b-perks__slogan {
+  @apply hidden;
+
+  @variant xl {
+    @apply absolute -right-12 bottom-60;
+    @apply block size-60 rotate-12;
+    @apply bg-cover opacity-30;
+    background-image: url("../../images/pa-all-day.png");
+  }
+}
+
+/* Alternate */
+
+.b-perk:nth-of-type(even) {
+  @variant sm {
+    @apply flex-row-reverse gap-3;
+  }
+}
+
+/* Last */
+
+/* leave room for 'pa all day' */
+:nth-last-child(1 of .b-perk) .b-perk__summary {
+  @variant xl {
+    max-width: 40ch;
+  }
+}
+
+/* Hover / Focus States */
+
+.b-perks__button:is(:hover, :focus) {
+  @apply bg-blue text-white;
+}

@@ -1,0 +1,70 @@
+/**
+ * =========================================================
+ * "With Sidebar" Template
+ * =========================================================
+**/
+
+.t-sidebar {
+  .l-body {
+    @apply relative;
+  }
+
+  .l-body__wrap {
+    @variant lg {
+      @apply relative z-1;
+      @apply grid gap-x-4 gap-y-s-1 mb-32;
+      grid-template-columns: auto var(--sidebar-width);
+      grid-template-rows: 1fr auto;
+    }
+  }
+
+  .l-body__masthead {
+    @variant lg {
+      grid-area: 1 / 1 / 1 / -1;
+    }
+  }
+
+  .l-body__content {
+    @variant lg {
+      @apply pr-s0;
+      @apply border-r border-neutral-500;
+    }
+  }
+
+  .l-body__sidebar {
+    @variant lg {
+      @apply mb-30;
+    }
+  }
+
+  .l-body__slogan {
+    @variant lg {
+      @apply absolute right-18 bottom-14;
+      @apply size-60 rotate-12;
+      @apply bg-cover opacity-30;
+      background-image: url("../../images/pa-all-day.png");
+    }
+  }
+
+  .c-page-header {
+    @variant lg {
+      @apply max-w-none;
+    }
+  }
+}
+
+/* Sidebar contains a colored group block */
+
+.t-sidebar:has(.l-sidebar .wp-block-group.has-background) {
+  .l-body__content {
+    @variant lg {
+      @apply border-r-0;
+    }
+  }
+
+  .l-body__sidebar {
+    @variant lg {
+      @apply mb-44;
+    }
+  }
+}

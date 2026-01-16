@@ -1,0 +1,35 @@
+/**
+ * =========================================================
+ * Carousel Block
+ * =========================================================
+**/
+
+.f-carousel {
+  --f-carousel-slide-width: 100%;
+
+  --f-arrow-color: #fff;
+  --f-arrow-pos: var(--s-1);
+  --f-arrow-border-radius: 100%;
+  --f-arrow-svg-stroke-width: 3;
+
+  @variant xs { --f-carousel-slide-width: calc(100% / 2); }
+  @variant md { --f-carousel-slide-width: calc(100% / 3); }
+  @variant lg { --f-carousel-slide-width: calc(100% / 4); }
+}
+
+.f-carousel__slide {
+  @apply relative aspect-[10/9];
+}
+
+.b-carousel__image {
+  @apply absolute inset-0 size-full object-cover;
+}
+
+/* Hide buttons when only one slide per page is shown: */
+.f-button {
+  @apply hidden;
+
+  @variant xs {
+    @apply flex;
+  }
+}

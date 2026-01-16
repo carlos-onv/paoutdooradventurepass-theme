@@ -1,0 +1,17 @@
+/**
+ * =========================================================
+ * Single Post View
+ * =========================================================
+**/
+
+body.single-post {
+  .c-page-header {
+    @apply mb-s-1;
+    @apply text-pretty;
+    font-size: clamp(2rem, 0.75rem + 3.125vw, 3rem)
+  }
+
+  .o-prose {
+    --h2-color: var(--color-blue);
+  }
+}

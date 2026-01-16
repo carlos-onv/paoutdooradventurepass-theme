@@ -1,0 +1,17 @@
+/**
+ * =========================================================
+ * Activity Icons Partial
+ * =========================================================
+**/
+
+.p-activities {
+  @apply flex flex-wrap items-center gap-4;
+}
+
+.p-activities__icon {
+  @apply h-9 fill-blue;
+}
+
+.p-activities__icon--kayaking {
+  zoom: 1.25;
+}

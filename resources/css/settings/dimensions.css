@@ -1,0 +1,65 @@
+/**
+ * =========================================================
+ * Dimension Settings
+ * =========================================================
+**/
+
+:root {
+  --sidebar-width: 30%;
+  --content-width: calc(45 * var(--text-p));
+  --wide-content-width: 1064px;
+  --admin-bar-height: 0px;
+
+  body.admin-bar {
+    --admin-bar-height: 46px;
+
+    @variant wp { --admin-bar-height: 32px; }
+  }
+}
+
+/* Spacing */
+
+:root {
+  --space-unit: --spacing(6);
+
+  --s-4: calc(var(--space-unit) * 1 / 8);
+  --s-3: calc(var(--space-unit) * 1 / 4);
+  --s-2: calc(var(--space-unit) * 1 / 2);
+  --s-1: calc(var(--space-unit) * 2 / 3);
+  --s-0: calc(var(--space-unit) * 7 / 8);
+  --s0: calc(var(--space-unit) * 1);
+  --s1: calc(var(--space-unit) * 1.5);
+  --s2: calc(var(--space-unit) * 2);
+  --s3: calc(var(--space-unit) * 3);
+  --s4: calc(var(--space-unit) * 4);
+
+  @variant md { --space-unit: --spacing(9); }
+  @variant xl { --space-unit: --spacing(12); }
+}
+
+@theme inline {
+  --spacing-s-4: var(--s-4);
+  --spacing-s-3: var(--s-3);
+  --spacing-s-2: var(--s-2);
+  --spacing-s-1: var(--s-1);
+  --spacing-s-0: var(--s-0);
+  --spacing-s0: var(--s0);
+  --spacing-s1: var(--s1);
+  --spacing-s2: var(--s2);
+  --spacing-s3: var(--s3);
+  --spacing-s4: var(--s4);
+}
+
+/* Block Spacing */
+
+:root {
+  --block-margin: calc(var(--baseline) * 1.25rem);
+
+  --block-padding-x: var(--spacing-s0);
+  --block-padding-y: calc(var(--block-padding) * 0.825);
+  --block-padding: var(--block-padding-x);
+
+  --block-padding-text:
+    var(--block-padding-y)
+    var(--block-padding-x);
+}

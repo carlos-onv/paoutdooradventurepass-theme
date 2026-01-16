@@ -1,0 +1,77 @@
+/**
+ * =========================================================
+ * Color Utilities
+ * ---------------------------------------------------------
+ * @see colors.css for color tokens.
+ * =========================================================
+**/
+
+/* Background */
+
+.has-blue-background-color        { @apply bg-blue; }
+.has-sky-background-color         { @apply bg-sky; }
+.has-forest-background-color      { @apply bg-forest; }
+.has-green-background-color       { @apply bg-green; }
+.has-mint-background-color        { @apply bg-mint; }
+.has-yellow-background-color      { @apply bg-yellow; }
+.has-red-background-color         { @apply bg-red; }
+.has-purple-background-color      { @apply bg-purple; }
+.has-brown-background-color       { @apply bg-brown; }
+
+.has-black-background-color       { @apply bg-black; }
+.has-neutral-950-background-color { @apply bg-neutral-950; }
+.has-neutral-900-background-color { @apply bg-neutral-900; }
+.has-neutral-800-background-color { @apply bg-neutral-800; }
+.has-neutral-700-background-color { @apply bg-neutral-700; }
+.has-neutral-600-background-color { @apply bg-neutral-600; }
+.has-neutral-500-background-color { @apply bg-neutral-500; }
+.has-neutral-400-background-color { @apply bg-neutral-400; }
+.has-neutral-300-background-color { @apply bg-neutral-300; }
+.has-neutral-200-background-color { @apply bg-neutral-200; }
+.has-neutral-100-background-color { @apply bg-neutral-100; }
+.has-neutral-050-background-color { @apply bg-neutral-050; }
+.has-white-background-color       { @apply bg-white; }
+
+.has-background {
+  --h2-color: currentcolor;
+  --h3-color: currentcolor;
+  --h4-color: currentcolor;
+  --h5-color: currentcolor;
+}
+
+/* Foreground */
+
+.has-blue-color { @apply text-blue; }
+.has-sky-color { @apply text-sky; }
+.has-forest-color { @apply text-forest; }
+.has-green-color { @apply text-green; }
+.has-mint-color { @apply text-mint; }
+.has-yellow-color { @apply text-yellow; }
+.has-red-color { @apply text-red; }
+.has-purple-color { @apply text-purple; }
+.has-brown-color { @apply text-brown; }
+
+.has-black-color { @apply text-black; }
+.has-neutral-950-color { @apply text-neutral-950; }
+.has-neutral-900-color { @apply text-neutral-900; }
+.has-neutral-800-color { @apply text-neutral-800; }
+.has-neutral-700-color { @apply text-neutral-700; }
+.has-neutral-600-color { @apply text-neutral-600; }
+.has-neutral-500-color { @apply text-neutral-500; }
+.has-neutral-400-color { @apply text-neutral-400; }
+.has-neutral-300-color { @apply text-neutral-300; }
+.has-neutral-200-color { @apply text-neutral-200; }
+.has-neutral-100-color { @apply text-neutral-100; }
+.has-neutral-050-color { @apply text-neutral-050; }
+.has-white-color { @apply text-white; }
+
+/* Links within color regions */
+
+.has-background a:not([class]) {
+  @apply text-inherit;
+
+  &:is(:hover, :focus) {
+    @apply -mx-0.5 px-0.5;
+    @apply bg-yellow text-blue;
+  }
+}

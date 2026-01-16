@@ -1,0 +1,43 @@
+/**
+ * =========================================================
+ * Teaser Component
+ * =========================================================
+**/
+
+.c-teaser {
+  @apply flex flex-col mb-12 gap-(--s-1);
+
+  @variant xs {
+    @apply flex-row;
+  }
+
+  @variant md {
+    @apply my-s1;
+  }
+}
+
+.c-teaser__image {
+  @apply block mt-2 rounded;
+}
+
+.c-teaser__content {
+  @apply flex-1;
+}
+
+.c-teaser__title {
+  @apply m-0! mb-1.5!;
+}
+
+.c-teaser__link {
+  @apply no-underline;
+  @apply transition-colors;
+
+  &:is(:hover, :focus) {
+    @apply text-purple;
+  }
+}
+
+.c-teaser__excerpt {
+  @apply m-0! mb-3!;
+  max-width: 72ch;
+}

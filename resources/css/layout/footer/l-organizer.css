@@ -1,0 +1,31 @@
+/**
+ * =========================================================
+ * Layout > Footer > Secondary > Organizer
+ * =========================================================
+**/
+
+.l-organizer__link {
+  @apply mx-auto;
+
+  @variant sm {
+    @apply self-start;
+  }
+
+  @variant lg {
+    @apply mt-2;
+  }
+}
+
+.l-organizer__logo {
+  @apply w-32 fill-sky transition;
+
+  @variant md {
+    @apply w-37.5;
+  }
+}
+
+/* Hover / Focus States */
+
+.l-organizer__link:is(:hover, :focus) .l-organizer__logo {
+  @apply fill-white;
+}

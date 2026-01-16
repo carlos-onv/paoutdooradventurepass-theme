@@ -1,0 +1,153 @@
+/**
+ * =========================================================
+ * Gallery Block
+ * =========================================================
+**/
+
+.wp-block-gallery.has-nested-images {
+  --gallery-gap: var(--s-2);
+
+  @apply flex flex-wrap clear-both;
+  @apply gap-(--gallery-gap)!;
+  align-items: normal;
+
+  .wp-block-image {
+    @apply relative;
+    @apply flex flex-grow flex-col justify-center;
+    @apply max-w-full;
+
+    > div,
+    > a {
+      @apply flex-grow flex-col m-0;
+    }
+
+    img {
+      @apply block w-auto h-auto;
+      @apply max-w-full!;
+    }
+
+    figcaption {
+      @apply absolute bottom-0 left-0;
+      @apply mb-0 p-2 w-full overflow-auto;
+      @apply text-sm text-center;
+      @apply text-white;
+      @apply bg-gradient-to-t from-black/70;
+      @apply via-black/30 via-70% to-black/0;
+      max-height: 60%;
+
+      img {
+        @apply inline;
+      }
+
+      a {
+        color: inherit;
+      }
+    }
+
+    &:not(#individual-image) {
+      @apply m-0;
+      width: calc(50% - (var(--gallery-gap) / 2));
+    }
+  }
+
+  figcaption {
+    @apply pt-0 flex-grow basis-full text-center;
+  }
+
+  /* Aligned Gallery */
+
+  &.alignleft,
+  &.alignright {
+    @apply w-full;
+
+    @variant xs {
+      max-width: 33vw;
+    }
+  }
+
+  &.aligncenter {
+    @apply justify-center;
+  }
+
+  &.alignwide,
+  &.alignfull {
+    @apply px-s0;
+  }
+
+  /* Is Not Cropped */
+
+  &:not(.is-cropped) {
+    .wp-block-image:not(#individual-image) {
+      @apply mt-0 mb-auto;
+    }
+  }
+
+  /* Is Cropped */
+
+  &.is-cropped {
+    .wp-block-image:not(#individual-image) {
+      align-self: inherit;
+
+      > div:not(.components-drop-zone),
+      > a {
+        @apply flex;
+      }
+
+      a,
+      img {
+        @apply w-full h-full object-cover;
+        flex: 1 0 0%;
+      }
+    }
+  }
+
+  /* Columns */
+
+  &.columns-1 .wp-block-image:not(#individual-image) {
+    @apply w-full;
+  }
+
+  @variant sm {
+    &.columns-3 .wp-block-image:not(#individual-image) {
+      width: calc(1 / 3 * 100% - (var(--gallery-gap) * 2 / 3));
+    }
+
+    &.columns-4 .wp-block-image:not(#individual-image) {
+      width: calc(1 / 4 * 100% - (var(--gallery-gap) * 3 / 4));
+    }
+
+    &.columns-5 .wp-block-image:not(#individual-image) {
+      width: calc(1 / 5 * 100% - (var(--gallery-gap) * 4 / 5));
+    }
+
+    &.columns-6 .wp-block-image:not(#individual-image) {
+      width: calc(1 / 6 * 100% - (var(--gallery-gap) * 5 / 6));
+    }
+
+    &.columns-7 .wp-block-image:not(#individual-image) {
+      width: calc(1 / 7 * 100% - (var(--gallery-gap) * 6 / 7));
+    }
+
+    &.columns-8 .wp-block-image:not(#individual-image) {
+      width: calc(1 / 8 * 100% - (var(--gallery-gap) * 7 / 8));
+    }
+
+    /* Default (3 columns) */
+
+    &.columns-default {
+      .wp-block-image:not(#individual-image) {
+        width: calc(1 / 3 * 100% - (var(--gallery-gap) * 2 / 3));
+      }
+
+      .wp-block-image:not(#individual-image):first-child:nth-last-child(2),
+      .wp-block-image:not(#individual-image):first-child:nth-last-child(2) ~ .wp-block-image:not(#individual-image) {
+        width: calc(1 / 2 * 100% - (var(--gallery-gap) * 1 / 2));
+      }
+
+      .wp-block-image:not(#individual-image):first-child:nth-last-child(1) {
+        @apply w-full;
+      }
+    }
+  }
+
+}

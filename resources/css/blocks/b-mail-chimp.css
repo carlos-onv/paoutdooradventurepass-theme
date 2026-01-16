@@ -1,0 +1,46 @@
+/**
+ * =========================================================
+ * Mailchimp Block
+ * =========================================================
+**/
+
+.b-mailchimp__fields {
+  @apply flex flex-col items-stretch gap-3 w-full;
+  @apply max-w-96 mx-auto;
+
+  @variant xs {
+    @apply flex-row;
+  }
+}
+
+.b-mailchimp__label {
+  @apply sr-only;
+}
+
+.b-mailchimp__field {
+  @apply bg-white border-neutral-400 rounded-none;
+
+  @variant xs {
+    @apply flex-1;
+  }
+}
+
+.b-mailchimp__button {
+  @apply flex-center px-6;
+  @apply text-base;
+}
+
+.b-mailchimp__terms {
+  @apply mt-3 text-sm;
+}
+
+/* Focus States */
+
+.b-mailchimp__field:focus {
+  @apply outline-2 -outline-offset-2 outline-current;
+  @apply border-current;
+}
+
+.b-mailchimp__button:is(:hover, :focus) {
+  @apply bg-blue;
+}

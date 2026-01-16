@@ -1,0 +1,49 @@
+/**
+ * =========================================================
+ * Layout > Header
+ * =========================================================
+**/
+
+.l-header {
+  @apply flex flex-col px-6 pb-3 gap-4;
+
+  @variant xs {
+    @apply pb-0;
+  }
+
+  @variant xl {
+    @apply gap-6;
+  }
+}
+
+.l-header__banner {
+  @apply w-full;
+}
+
+.l-header__wrap { /* .o-wrap */
+  @apply relative;
+  @apply flex flex-col w-full;
+  @apply text-white;
+
+  @variant xm {
+    @apply flex-row flex-wrap items-center;
+  }
+
+  @variant 1x {
+    @apply gap-6;
+  }
+}
+
+.l-header__brand {
+  @apply py-1.5;
+}
+
+.l-header__nav {
+  @variant md {
+    @apply flex-1 pb-2;
+  }
+
+  @variant xl {
+    @apply -mr-6;
+  }
+}

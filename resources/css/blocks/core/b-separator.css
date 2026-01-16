@@ -1,0 +1,32 @@
+/**
+ * =========================================================
+ * Separator Block
+ * =========================================================
+**/
+
+.wp-block-separator {
+  @apply w-40 mx-auto my-s0 border-y border-current;
+}
+
+/* Wide */
+
+.wp-block-separator.is-style-wide {
+  @apply w-full;
+}
+
+/* Dots */
+
+.wp-block-separator.is-style-dots {
+  @apply w-full h-auto my-s-2 border-0 text-center;
+  @apply bg-none!;
+  line-height: var(--s0);
+
+  &::before {
+    @apply text-current;
+    content: '···';
+    font-family: serif;
+    font-size: 1.5em;
+    letter-spacing: 2em;
+    padding-left: 2em;
+  }
+}

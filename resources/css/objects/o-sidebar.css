@@ -1,0 +1,24 @@
+/**
+ * =========================================================
+ * Sidebar Object
+ * ---------------------------------------------------------
+ * @link https://every-layout.dev/layouts/sidebar/
+ * =========================================================
+**/
+
+.o-sidebar {
+  --side-width: auto;
+  --content-min-width: 50%;
+  @apply flex flex-wrap gap-s-1;
+}
+
+.o-sidebar > :first-child {
+  @apply flex-grow;
+  flex-basis: var(--side-width);
+}
+
+.o-sidebar > :last-child {
+  flex-basis: 0;
+  flex-grow: 999;
+  min-inline-size: var(--content-min-width);
+}

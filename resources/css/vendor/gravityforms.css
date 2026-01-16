@@ -1,0 +1,119 @@
+/**
+ * =========================================================
+ * Gravity Forms / Vendor Overrides
+ * ---------------------------------------------------------
+ * https://docs.gravityforms.com/guide-to-gravity-forms-2-5-for-theme-developers/#new-stylesheets
+ * =========================================================
+**/
+
+.gform_wrapper.gform_wrapper {
+
+  .gform_heading {
+    @apply my-s-1;
+
+    .gform_title {
+      @apply text-h4;
+    }
+  }
+
+  .gform_body {
+    .gform_fields {
+
+      .gfield {
+        .gfield_required {
+          @apply text-color-required;
+        }
+      }
+    }
+  }
+
+  .gform_footer,
+  .gform_page_footer {
+    [type='submit'],
+    [type='button'],
+    .button {
+      @apply c-button;
+      @apply my-0;
+      @apply bg-purple text-white;
+      @apply justify-center;
+      @apply rounded-none;
+      @apply cursor-pointer;
+      min-width: 188px;
+
+      &:is(:hover, :focus) {
+        @apply bg-blue outline-none;
+      }
+    }
+  }
+
+  /* Validation */
+
+  .gform_validation_errors {
+    @apply mb-6 border-0 shadow-none;
+    @apply bg-color-required;
+
+    &,
+    > h2 {
+      @apply text-white;
+    }
+  }
+
+  .validation_message {
+    @apply p-0 border-0;
+    @apply font-bold;
+    @apply bg-transparent text-color-required;
+  }
+
+  .gfield_error {
+    legend,
+    label {
+      @apply text-color-required;
+    }
+
+    [type="text"],
+    [type="url"],
+    [type="email"],
+    [type="tel"],
+    [type="number"],
+    [type="password"],
+    select,
+    textarea {
+      @apply border-color-required;
+    }
+
+    .validation_message {
+      @apply mt-1.5 clear-both;
+      @apply text-sm font-normal normal-case italic tracking-normal;
+      @apply text-color-required;
+    }
+  }
+
+  .ginput_complex label {
+    @apply opacity-50;
+    @apply text-xs uppercase font-semibold tracking-widest;
+  }
+
+  /* Hide "characters remaining" */
+  .charleft {
+    @apply hidden;
+  }
+
+  /* Turnstile: constrain width on mobile: */
+  .cf-turnstile {
+    @apply max-w-full overflow-x-auto;
+  }
+}
+
+/* Confirmation */
+
+.gform_confirmation_wrapper {
+  @apply p-9;
+  @apply text-white text-center;
+  @apply bg-green rounded-xl;
+
+  .gform_confirmation_message {
+    br {
+      @apply hidden;
+    }
+  }
+}

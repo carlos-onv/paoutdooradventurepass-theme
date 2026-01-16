@@ -1,0 +1,28 @@
+/**
+ * =========================================================
+ * Heading Block
+ * =========================================================
+**/
+
+/* Fancy */
+
+h2.is-style-fancy {
+  @apply flex flex-col items-center gap-[0.125em];
+  @apply max-w-(--wide-content-width)!;
+  @apply text-center text-blue;
+  font-size: clamp(24px, calc(1.5rem + ((1vw - 3.2px) * 7.5)), 96px);
+  margin-inline: calc(50% - 50vw) !important;
+  transform: translateX(calc(50vw - 50%));
+
+  em {
+    @apply font-text font-medium italic;
+    @apply tracking-normal text-neutral-500/80;
+    font-size: clamp(18px, calc(1.125rem + ((1vw - 3.2px) * 3.125)), 48px);
+  }
+}
+
+/* Italic */
+
+.is-style-italic {
+  @apply font-text font-semibold tracking-normal italic;
+}

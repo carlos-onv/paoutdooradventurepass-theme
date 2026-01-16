@@ -1,0 +1,29 @@
+/*
+ * =========================================================
+ * HTML / Body Elements
+ * =========================================================
+**/
+
+html {
+  @apply font-text;
+  @apply overflow-y-scroll;
+  @apply scroll-smooth;
+}
+
+body {
+  @apply text-p subpixel-antialiased;
+  @apply bg-blue text-color-default;
+
+  &::before {
+    @variant xm {
+      @apply fixed inset-0 -z-1 content-[''];
+      @apply bg-gradient-to-b from-blue to-sky;
+      @apply from-[240px] to-[90%];
+      @apply will-change-transform;
+    }
+  }
+}
+
+@view-transition {
+  navigation: auto;
+}

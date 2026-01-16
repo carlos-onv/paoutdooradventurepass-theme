@@ -1,0 +1,26 @@
+/**
+ * =========================================================
+ * Homepage View
+ * =========================================================
+**/
+
+body.home {
+  .l-body {
+    @apply pt-0;
+  }
+
+  .l-content {
+    .b-hero,
+    .b-tagline,
+    .b-perks,
+    .b-adventures,
+    .b-carousel {
+      --block-margin: 0;
+    }
+
+    > .wp-block-group:last-child {
+      --block-margin: 0;
+      @apply border-t-15 border-white;
+    }
+  }
+}

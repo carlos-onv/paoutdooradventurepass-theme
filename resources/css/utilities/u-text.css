@@ -1,0 +1,31 @@
+/**
+ * =========================================================
+ * Text Formatting Utilities
+ * ---------------------------------------------------------
+ * @see typography.css for Sizes scales.
+ * =========================================================
+**/
+
+/* Formatting */
+
+@utility u-uppercased {
+  @apply font-display font-bold uppercase tracking-widest;
+  @apply text-uc;
+}
+
+@utility font-display {
+  @apply antialiased -tracking-[0.125em];
+}
+
+/* Sizes */
+
+.has-xlarge-font-size { @apply text-wp-xl; }
+.has-large-font-size  { @apply text-wp-lg; }
+.has-normal-font-size { @apply text-p; }
+.has-small-font-size  { @apply text-wp-sm; }
+
+/* Alignments */
+
+.has-text-align-left   { @apply text-left; }
+.has-text-align-center { @apply text-center; }
+.has-text-align-right  { @apply text-right; }

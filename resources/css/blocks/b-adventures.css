@@ -1,0 +1,72 @@
+/**
+ * =========================================================
+ * Adventures Block
+ * =========================================================
+**/
+
+.b-adventures {
+  --block-margin: 0;
+  margin-top: -12vw !important;
+}
+
+.b-adventures__mountains {
+  @apply w-full;
+}
+
+.b-adventures__land {
+  @apply bg-blue text-white;
+}
+
+.b-adventures__content { /* .o-wrap */
+  @apply p-6 -translate-y-[8vw];
+}
+
+.b-adventures__heading {
+  @apply text-white;
+}
+
+.b-adventures__heading em {
+  @apply block mb-4;
+  @apply font-text font-medium italic;
+  @apply tracking-normal text-neutral-500/80;
+  @apply text-center text-white;
+  font-size: clamp(18px, calc(1.125rem + ((1vw - 3.2px) * 3.125)), 48px);
+}
+
+.b-adventures__heading > .text-fit {
+  @apply font-display text-yellow;
+  @apply text-center;
+}
+
+.b-adventures__state {
+  @apply relative aspect-[2000/1160];
+  @apply flex-center mt-4 -mb-[4vw];
+  @apply fill-sky;
+}
+
+.b-adventures__pa {
+  @apply absolute inset-0;
+}
+
+.b-adventures__button {
+  @apply relative;
+  @apply mt-s0;
+  @apply text-lg/[1.1] text-center;
+  @apply bg-yellow text-blue;
+  @apply rounded-full transition;
+  box-shadow: 0 0 4vw 3vw var(--color-blue);
+
+  @variant md {
+    @apply text-2xl;
+  }
+}
+
+/* Hover / Focus States */
+
+.b-adventures__button:is(:hover, :focus) {
+  @apply bg-purple text-white;
+
+  @variant sm {
+    @apply scale-105;
+  }
+}

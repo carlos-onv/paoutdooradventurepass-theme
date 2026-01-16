@@ -1,0 +1,135 @@
+/**
+ * =========================================================
+ * WordPress Login Stylesheet
+ * =========================================================
+**/
+
+@import "tailwindcss" theme(static);
+
+@import './settings/breakpoints.css';
+@import './settings/colors.css';
+
+body.login {
+  @apply bg-gradient-to-br from-sky to-blue;
+}
+
+#login {
+  @apply flex flex-col justify-center p-0 h-full w-[350px];
+
+  .message {
+    @apply m-0 mt-4 border-0;
+    @apply bg-white text-blue;
+    @apply text-center;
+    @apply shadow-none;
+  }
+
+  #login_error {
+    @apply m-0 mt-4 border-0;
+    @apply bg-white text-red;
+    @apply text-center;
+    @apply shadow-none;
+
+    br + br {
+      @apply hidden;
+    }
+  }
+
+  @variant xs {
+    .message,
+    h1 a,
+    #login_error,
+    #loginform {
+      @apply rounded-md;
+    }
+  }
+
+  h1 a {
+    @apply flex items-center m-0 -mt-8 p-0 pt-2 h-auto w-auto;
+    @apply bg-none indent-0;
+
+    &:focus {
+      @apply bg-blue outline-none shadow-none;
+    }
+  }
+
+  .logo {
+    @apply mx-auto mb-4;
+    @apply -rotate-1;
+  }
+
+  #loginform {
+    @apply p-6;
+    @apply bg-white/20 text-color-default;
+    @apply border-0 shadow-none;
+
+    label {
+      @apply relative z-1;
+      @apply text-white;
+    }
+
+    input {
+      @apply border-white opacity-80;
+      @apply transition;
+
+      &:focus {
+        @apply opacity-100;
+        box-shadow: 0 0 0 3px var(--color-yellow);
+      }
+
+      &::selection {
+        @apply bg-sky;
+      }
+    }
+
+    .wp-hide-pw {
+      @apply border-0 border-l border-transparent;
+      @apply transition;
+
+      &:focus {
+        @apply border-0;
+        @apply bg-yellow outline-none;
+        @apply shadow-none rounded-l-none;
+        box-shadow: 0 0 16px --alpha(var(--colors-yellow) / 50%);
+      }
+    }
+
+    .g-recaptcha {
+      @apply mx-0 mt-3 mb-6 p-1;
+      @apply bg-[#f9f9f9] opacity-80 rounded;
+      @apply overflow-hidden;
+
+      > div {
+        @apply w-[300px]! h-[72px]!;
+        @apply overflow-hidden;
+      }
+
+      > div > div {
+        @apply -m-[2px] w-[304px] h-[78px];
+      }
+    }
+  }
+
+  #wp-submit {
+    @apply bg-blue text-white;
+    @apply border-0 shadow-none transition;
+    @apply opacity-100!;
+    text-shadow: none;
+
+    &:is(:hover, :focus) {
+      @apply bg-green text-white;
+    }
+  }
+
+  #nav,
+  #backtoblog,
+  .privacy-policy-page-link {
+    a {
+      @apply p-0.5;
+      @apply text-white/75 transition;
+
+      &:is(:hover, :focus) {
+        @apply bg-white text-blue;
+      }
+    }
+  }
+}

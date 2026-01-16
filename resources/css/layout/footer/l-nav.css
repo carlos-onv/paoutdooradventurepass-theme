@@ -1,0 +1,39 @@
+/**
+ * =========================================================
+ * Layout > Footer > Secondary > Nav
+ * =========================================================
+**/
+
+.l-nav--footer {
+  @apply flex flex-1;
+
+  @variant xl {
+    @apply pl-[1vw];
+  }
+
+  .l-nav__list {
+    column-gap: clamp(0.5rem, 4vw, 5rem);
+    columns: 2 204px;
+  }
+
+  .l-nav__item {
+    @apply py-0.5;
+  }
+
+  .l-nav__link {
+    @apply block p-3;
+    @apply font-medium text-base text-center;
+    @apply text-sky transition;
+
+    @variant sm {
+      @apply p-1;
+      @apply text-left;
+    }
+  }
+
+  /* Hover / Focus States */
+
+  .l-nav__link:is(:hover, :focus) {
+    @apply text-white;
+  }
+}

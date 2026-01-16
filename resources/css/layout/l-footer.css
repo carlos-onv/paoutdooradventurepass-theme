@@ -1,0 +1,111 @@
+/**
+ * =========================================================
+ * Layout > Footer
+ * =========================================================
+**/
+
+.l-footer {
+  @apply bg-sky bg-cover bg-fixed;
+  background-image: url("../../images/topo-map.png");
+  background-size: 100vw auto;
+
+  @supports (-webkit-touch-callout: none) {
+    @apply bg-none;
+  }
+}
+
+.l-footer__banner {
+  @apply px-6 py-2;
+  @apply bg-green text-white text-center;
+  @apply border-b-15 border-white;
+}
+
+.l-footer__primary {
+  @apply flex-center px-6 pt-s2 pb-s0;
+}
+
+.l-footer__trees {
+  @apply aspect-[4/1] bg-cover;
+  background-image: url("../../images/treeline.png");
+
+  @variant md { @apply aspect-[6/1]; }
+  @variant lg { @apply aspect-[8/1]; }
+  @variant xl { @apply aspect-[12/1]; }
+}
+
+.l-footer__secondary {
+  @apply bg-blue text-white p-6;
+}
+
+.l-footer__secondary-wrap { /* .o-wrap */
+  @apply grid gap-s0 pb-s-1;
+  grid-template-areas:
+    'subscribe'
+    'nav'
+    'brand'
+  ;
+
+  @variant md {
+    @apply grid gap-s0 pb-s-1;
+    grid-template:
+      'subscribe subscribe' 1fr
+      'nav     brand' auto
+      / auto clamp(240px, 30%, 382px);
+  }
+
+  @variant lg {
+    grid-template-areas:
+      'subscribe brand'
+      'nav     brand'
+    ;
+  }
+}
+
+.l-footer__subscribe {
+  grid-area: subscribe;
+}
+
+.l-footer__nav {
+  @apply inline-flex flex-col items-center gap-4 mx-auto;
+  grid-area: nav;
+
+  @variant sm {
+    @apply flex-row gap-s0;
+  }
+
+  @variant md {
+    @apply mx-0;
+  }
+}
+
+.l-footer__brand {
+  grid-area: brand;
+
+  @variant lg {
+    @apply mt-auto pb-4;
+  }
+}
+
+.l-footer__conclusion {
+  @apply p-6;
+  @apply bg-green text-blue;
+
+  @variant sm { @apply py-5; }
+  @variant lg { @apply py-3.5; }
+}
+
+.l-footer__conclusion-wrap { /* .o-wrap */
+  @apply flex flex-col items-center gap-4;
+
+  @variant sm {
+    @apply flex-row-reverse gap-6;
+  }
+}
+
+.l-footer__legal {
+  @apply text-center text-balance;
+
+  @variant sm {
+    @apply flex-1 text-left
+  }
+}

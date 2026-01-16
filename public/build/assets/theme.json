@@ -1,0 +1,219 @@
+{
+  "__processed__": "This file was generated using Vite",
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "background": {
+      "backgroundImage": true
+    },
+    "color": {
+      "custom": false,
+      "customDuotone": false,
+      "customGradient": false,
+      "defaultDuotone": false,
+      "defaultGradients": false,
+      "defaultPalette": false,
+      "duotone": [],
+      "text": true,
+      "background": true,
+      "palette": [
+        {
+          "name": "Blue",
+          "slug": "blue",
+          "color": "#004282"
+        },
+        {
+          "name": "Sky",
+          "slug": "sky",
+          "color": "#99c9f2"
+        },
+        {
+          "name": "Forest",
+          "slug": "forest",
+          "color": "#00843e"
+        },
+        {
+          "name": "Green",
+          "slug": "green",
+          "color": "#65c26e"
+        },
+        {
+          "name": "Mint",
+          "slug": "mint",
+          "color": "#b2d9b2"
+        },
+        {
+          "name": "Yellow",
+          "slug": "yellow",
+          "color": "#ffbb25"
+        },
+        {
+          "name": "Red",
+          "slug": "red",
+          "color": "#ec5631"
+        },
+        {
+          "name": "Purple",
+          "slug": "purple",
+          "color": "#995799"
+        },
+        {
+          "name": "Brown",
+          "slug": "brown",
+          "color": "#85673e"
+        },
+        {
+          "name": "Black",
+          "slug": "black",
+          "color": "#000"
+        },
+        {
+          "name": "Neutral (950)",
+          "slug": "neutral-950",
+          "color": "#0a0a0a"
+        },
+        {
+          "name": "Neutral (900)",
+          "slug": "neutral-900",
+          "color": "#171717"
+        },
+        {
+          "name": "Neutral (800)",
+          "slug": "neutral-800",
+          "color": "#262626"
+        },
+        {
+          "name": "Neutral (700)",
+          "slug": "neutral-700",
+          "color": "#404040"
+        },
+        {
+          "name": "Neutral (600)",
+          "slug": "neutral-600",
+          "color": "#5d5d5d"
+        },
+        {
+          "name": "Neutral (500)",
+          "slug": "neutral-500",
+          "color": "#707070"
+        },
+        {
+          "name": "Neutral (400)",
+          "slug": "neutral-400",
+          "color": "#a3a3a3"
+        },
+        {
+          "name": "Neutral (300)",
+          "slug": "neutral-300",
+          "color": "#d4d4d4"
+        },
+        {
+          "name": "Neutral (200)",
+          "slug": "neutral-200",
+          "color": "#e5e5e5"
+        },
+        {
+          "name": "Neutral (100)",
+          "slug": "neutral-100",
+          "color": "#f5f5f5"
+        },
+        {
+          "name": "Neutral (050)",
+          "slug": "neutral-050",
+          "color": "#fafafa"
+        },
+        {
+          "name": "White",
+          "slug": "white",
+          "color": "#fff"
+        }
+      ]
+    },
+    "custom": {},
+    "layout": {
+      "contentSize": "64rem",
+      "wideSize": "1280px"
+    },
+    "spacing": {
+      "margin": false,
+      "padding": false,
+      "units": [
+        "px",
+        "%",
+        "em",
+        "rem",
+        "vw",
+        "vh"
+      ]
+    },
+    "typography": {
+      "customFontSize": false,
+      "dropCap": false,
+      "fontStyle": false,
+      "fontWeight": false,
+      "letterSpacing": false,
+      "lineHeight": false,
+      "textDecoration": false,
+      "textTransform": false,
+      "fontSizes": [
+        {
+          "name": "Small",
+          "slug": "small",
+          "size": "var(--fs-wp-sm)"
+        },
+        {
+          "name": "Normal",
+          "slug": "normal",
+          "size": "var(--fs-p)"
+        },
+        {
+          "name": "Large",
+          "slug": "large",
+          "size": "var(--fs-wp-lg)"
+        },
+        {
+          "name": "X-Large",
+          "slug": "xlarge",
+          "size": "var(--fs-wp-xl)"
+        }
+      ],
+      "defaultFontSizes": false,
+      "fontFamilies": [
+        {
+          "name": "sans",
+          "slug": "sans",
+          "fontFamily": "ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji"
+        },
+        {
+          "name": "serif",
+          "slug": "serif",
+          "fontFamily": "ui-serif,Georgia,Cambria,Times New Roman,Times,serif"
+        },
+        {
+          "name": "mono",
+          "slug": "mono",
+          "fontFamily": "Courier,sans-serif"
+        },
+        {
+          "name": "display",
+          "slug": "display",
+          "fontFamily": "Lulo,sans-serif"
+        },
+        {
+          "name": "text",
+          "slug": "text",
+          "fontFamily": "Monorale,sans-serif"
+        }
+      ]
+    }
+  },
+  "styles": {
+    "spacing": {
+      "blockGap": "1.5rem",
+      "padding": {
+        "left": "1.5rem",
+        "right": "1.5rem"
+      }
+    }
+  }
+}

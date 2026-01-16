@@ -1,0 +1,31 @@
+/**
+ * =========================================================
+ * Single Provider View
+ * =========================================================
+**/
+
+.single-wpsl_stores {
+  .c-page-header {
+    @apply max-w-none;
+    @apply text-[2.5rem]/[1.1];
+  }
+
+  .l-content {
+    h2 {
+      @apply text-p;
+
+      &:first-of-type {
+        @apply mt-s-0;
+      }
+    }
+
+    h3 {
+      @apply text-p font-text font-bold tracking-normal;
+      @apply text-color-default;
+    }
+
+    p + h2 {
+      @apply mt-0! -mb-4!;
+    }
+  }
+}

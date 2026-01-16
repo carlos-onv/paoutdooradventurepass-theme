@@ -1,0 +1,34 @@
+/**
+ * =========================================================
+ * Tagline Block
+ * =========================================================
+**/
+
+.b-tagline {
+  @apply px-6;
+  @apply bg-green text-white text-center;
+
+  @variant md { @apply py-3; }
+  @variant lg { @apply py-6; }
+}
+
+.b-tagline__small {
+  @apply py-3;
+
+  @variant sm {
+    @apply hidden;
+  }
+
+  .c-tagline__phrase {
+    @apply block my-2;
+    @apply font-display text-2xl;
+  }
+}
+
+.b-tagline__large {
+  @apply hidden;
+
+  @variant sm {
+    @apply block;
+  }
+}

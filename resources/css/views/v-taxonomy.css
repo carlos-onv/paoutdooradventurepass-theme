@@ -1,0 +1,14 @@
+/**
+ * =========================================================
+ * Single Taxonomy (Category, Activity) View
+ * =========================================================
+**/
+
+.v-tax__description {
+  @apply -mt-s-2 mb-s0;
+
+  p {
+    @apply my-0;
+    @apply text-wp-lg text-center text-balance;
+  }
+}

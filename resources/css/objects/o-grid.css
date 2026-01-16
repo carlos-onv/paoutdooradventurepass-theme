@@ -1,0 +1,16 @@
+/**
+ * =========================================================
+ * Grid Object
+ * ---------------------------------------------------------
+ * @link https://every-layout.dev/layouts/grid/
+ * ---------------------------------------------------------
+ * --width:       desired max width of individual item
+ * --max-per-row: max number of items per row (optional)
+ * =========================================================
+**/
+
+.o-grid,
+.o-grid .block-editor-block-list__layout {
+  @apply grid gap-s0;
+  grid-template-columns: repeat(auto-fit, minmax(min(var(--width, 272px), 100%), 1fr));
+}

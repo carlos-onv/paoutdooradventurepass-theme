@@ -1,0 +1,78 @@
+/**
+ * =========================================================
+ * Layout > Footer > Secondary > Subscribe
+ * =========================================================
+**/
+
+.l-subscribe {
+  @apply flex-center flex-wrap gap-3 pb-s-0;
+  @apply text-center;
+
+  @variant md {
+    @apply justify-start pb-0;
+    @apply text-left;
+  }
+
+  @variant lg {
+    @apply pt-8;
+  }
+}
+
+.l-subscribe__title {
+  @apply m-0;
+  @apply font-text subpixel-antialiased tracking-normal;
+  @apply text-balance;
+}
+
+.l-subscribe__form {
+  @apply flex flex-col gap-4 w-full max-w-[320px];
+
+  @variant xs {
+    @apply flex-row max-w-[600px];
+  }
+}
+
+.l-subscribe__field {
+  @apply flex-1;
+  @apply bg-white text-color-default;
+  @apply border-0 rounded-none;
+  @apply text-p tracking-wide text-center;
+
+  @variant xs {
+    @apply text-left;
+  }
+
+  &::placeholder {
+    @apply italic;
+  }
+}
+
+.l-subscribe__button {
+  @apply text-p justify-center;
+  @apply bg-transparent transition-none;
+}
+
+.l-subscribe__help {
+  @apply w-full;
+  @apply text-p;
+}
+
+.l-subscribe__link {
+  @apply text-inherit underline underline-offset-3;
+}
+
+/* Hover / Focus States */
+
+.l-subscribe__button:is(:hover, :focus) {
+  @apply bg-purple;
+}
+
+/* Keyboard Focus States */
+
+.l-subscribe__button:focus-visible {
+  @apply outline-blue! -outline-offset-5!;
+}
+
+.l-subscribe__field:focus-visible {
+  @apply outline-blue -outline-offset-5;
+}

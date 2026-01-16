@@ -1,0 +1,13 @@
+/**
+ * =========================================================
+ * Details Block
+ * =========================================================
+**/
+
+.wp-block-details summary {
+  @apply font-bold cursor-pointer;
+}
+
+.wp-block-details summary + * {
+  @apply mt-2;
+}

@@ -1,0 +1,58 @@
+/**
+ * =========================================================
+ * Burger Component
+ * =========================================================
+**/
+
+.c-burger {
+  --length: --spacing(6);
+  --thickness: --spacing(0.5);
+  --gap: --spacing(0.5);
+  --offset: calc(var(--gap) + var(--thickness));
+  --duration: 150ms;
+
+  @apply relative;
+  @apply block size-(--length);
+  @apply cursor-pointer;
+}
+
+.c-burger__wrapper {
+  @apply absolute left-1/2 top-1/2;
+  @apply block w-(--length);
+  @apply -translate-x-1/2 -translate-y-1/2;
+}
+
+.c-burger__ingredient {
+  @apply absolute;
+  @apply block w-full h-(--thickness);
+  @apply transition-transform duration-(--duration);
+  @apply ease-in-out;
+  @apply bg-current;
+  @apply rounded;
+  margin-top: calc(var(--thickness) / -2);
+}
+
+.c-burger__top-bun {
+  @apply -translate-y-(--offset);
+}
+
+.c-burger__bottom-bun {
+  @apply translate-y-(--offset);
+}
+
+.c-burger__patty {
+  @apply transition-opacity delay-0;
+}
+
+/* Expanded State */
+
+.c-burger.is-expanded,
+.c-burger.is-cross {
+  .c-burger__top-bun { @apply rotate-45 translate-y-0; }
+  .c-burger__bottom-bun { @apply -rotate-45 translate-y-0; }
+
+  .c-burger__patty {
+    @apply opacity-0 delay-0;
+    transition-duration: calc(var(--duration) / 3);
+  }
+}

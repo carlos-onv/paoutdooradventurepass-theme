@@ -1,0 +1,25 @@
+/**
+ * =========================================================
+ * Buttons Block
+ * =========================================================
+**/
+
+.wp-block-button__link {
+  @apply c-button;
+}
+
+/* Outline Variant */
+
+.wp-block-button.is-style-outline .wp-block-button__link {
+  @apply c-button--outline;
+}
+
+.wp-block-button__link.has-purple-background-color:is(:hover, :focus) {
+  @apply bg-blue;
+}
+
+/* Collections */
+
+.wp-block-buttons {
+  @apply flex flex-wrap gap-4;
+}

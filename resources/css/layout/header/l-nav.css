@@ -1,0 +1,127 @@
+/**
+ * =========================================================
+ * Layout > Header > Nav
+ * =========================================================
+**/
+
+.l-nav--header {
+  .l-nav__actuator {
+    @apply absolute top-0 -right-2;
+    @apply flex-center w-16 h-15;
+    @apply text-yellow;
+    @apply rounded transition cursor-pointer select-none;
+
+    @variant md {
+      @apply hidden;
+    }
+  }
+
+  .l-nav__burger {
+  --length: --spacing(9);
+  --thickness: --spacing(1);
+  --gap: --spacing(1.5);
+  }
+
+  .l-nav__panel {
+    @apply max-h-0 w-full overflow-hidden;
+    transition: max-height 0.8s cubic-bezier(0, 1, 0, 1) -0.1s;
+
+    @variant md {
+      @apply max-h-none transition-none;
+    }
+  }
+
+  .l-nav__list {
+    @apply flex flex-col gap-6 mt-4 pb-5;
+    @apply opacity-0;
+    @apply transition-opacity duration-150 ease-linear;
+
+    @variant xs {
+      @apply pb-0;
+    }
+
+    @variant md {
+      @apply flex-row justify-evenly gap-4;
+      @apply opacity-100 transition-none;
+    }
+
+    @variant xm {
+      @apply mt-0;
+    }
+
+    @variant xl {
+      @apply gap-8;
+    }
+  }
+
+  .l-nav__link {
+    @apply flex items-center gap-5;
+    @apply font-display text-base/tight;
+    @apply text-yellow;
+    @apply transition;
+
+    @variant md {
+      @apply flex-row gap-2;
+    }
+
+    @variant lg {
+      @apply gap-5;
+      @apply text-[1.125rem]/[1.2];
+    }
+
+    @variant xl {
+      @apply text-[1.375rem]/[1.2];
+    }
+  }
+
+  .l-nav__icon {
+    @apply w-15 h-10;
+    @apply fill-sky/60 transition;
+
+    @variant xl {
+      @apply h-13;
+    }
+
+    @variant lg {
+      @apply w-auto;
+    }
+  }
+
+  .l-nav__text {
+    @apply pt-0.5;
+  }
+
+  /* Expanded State */
+
+  &.is-expanded {
+    .l-nav__burger {
+      .c-burger__top-bun { @apply rotate-45 translate-y-0; }
+      .c-burger__bottom-bun { @apply -rotate-45 translate-y-0; }
+
+      .c-burger__patty {
+        @apply opacity-0 delay-0;
+        transition-duration: calc(var(--duration) / 3);
+      }
+    }
+
+    > .l-nav__panel {
+      max-height: 9999px;
+      transition-delay: 0s;
+      transition-timing-function: cubic-bezier(0.5, 0, 1, 0);
+    }
+
+    > .l-nav__panel > .l-nav__list {
+      @apply opacity-100 delay-300;
+    }
+  }
+
+  /* Hover / Focus States */
+
+  .l-nav__link:is(:hover, :focus) {
+    @apply text-white;
+
+    .l-nav__icon {
+      @apply fill-white;
+    }
+  }
+}

@@ -1,0 +1,71 @@
+/**
+ * =========================================================
+ * Category Cards Block
+ * =========================================================
+**/
+
+.c-category-cards {
+  @apply px-6;
+
+  @variant xs { @apply px-12; }
+  @variant xl { @apply px-0; }
+}
+
+.c-category-cards__wrap { /* .o-grid */
+  --width: 200px;
+  @apply gap-s-2;
+  grid-auto-rows: 1fr; /* Make all rows equal height */
+}
+
+.c-category-card {
+  @apply flex-center flex-col p-6;
+  @apply bg-neutral-050 text-blue;
+  @apply border border-neutral-200;
+  @apply rounded-md transition;
+}
+
+.c-category-card__icon {
+  @apply size-12 mb-2;
+  @apply fill-blue;
+
+  @variant sm {
+    @apply size-12 mb-2;
+  }
+}
+
+.c-category-card__name {
+  @apply block;
+  @apply text-wp-lg font-semibold leading-tight;
+  @apply text-center text-balance;
+}
+
+.c-category-card__description {
+  @apply block;
+  @apply text-base italic leading-tight text-center;
+  @apply text-balance;
+}
+
+/* Has Icon */
+
+.c-category-card:has(.c-category-card__icon) {
+  @apply justify-start;
+}
+
+/* Hover / Focus States */
+
+.c-category-card:has(a):hover,
+.c-category-card:focus-within {
+  @apply bg-mint/50 border-mint;
+}
+
+.c-category-card a:focus {
+  text-decoration: underline;
+}
+
+.c-category-card:focus-within {
+  @apply outline-4 outline-blue;
+}
+
+.c-category-card:focus-within :focus-visible {
+  @apply outline-transparent;
+}

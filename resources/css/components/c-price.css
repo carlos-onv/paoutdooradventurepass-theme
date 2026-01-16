@@ -1,0 +1,37 @@
+/**
+ * =========================================================
+ * Price Component
+ * =========================================================
+**/
+
+.c-price {
+  @apply inline-grid gap-x-2;
+  @apply font-display;
+  grid-template:
+    'currency amount'
+    'only amount'
+    / auto 1fr;
+  font-size: 8rem;
+  letter-spacing: -0.25em;
+  line-height: 0.85em;
+}
+
+.c-price__only {
+  @apply items-end;
+  grid-area: only;
+  font-size: 0.24em;
+  letter-spacing: -0.125em;
+  line-height: 0.9375em;
+}
+
+.c-price__currency {
+  grid-area: currency;
+  font-size: 0.64em;
+  letter-spacing: -0.25em;
+  line-height: 0.9375em;
+  text-align: right;
+}
+
+.c-price__amount {
+  grid-area: amount;
+}

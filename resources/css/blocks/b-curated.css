@@ -1,0 +1,68 @@
+/**
+ * =========================================================
+ * Curated Category Block
+ * =========================================================
+**/
+
+.b-curated {
+  @apply flex-center flex-col p-6;
+  @apply bg-neutral-050;
+  @apply border border-neutral-200;
+  @apply rounded-md transition;
+}
+
+.b-curated__icon {
+  @apply mb-2 w-18;
+  @apply fill-green;
+}
+
+.b-curated__title {
+  @apply w-full text-center;
+  @apply text-forest;
+}
+
+.b-curated__subtitle {
+  @apply mt-2;
+  @apply text-xl font-semibold text-neutral-600;
+}
+
+.b-curated__summary {
+  @apply mt-4;
+  @apply text-center text-balance;
+}
+
+.b-curated__activities {
+  @apply text-center;
+  @apply mt-4;
+  @apply text-sm font-bold uppercase tracking-wide;
+  @apply text-balance leading-relaxed;
+  @apply text-neutral-600;
+}
+
+.b-curated__activity {
+  @apply inline-block mr-1;
+}
+
+.b-curated__activity:not(:last-child)::after {
+  @apply ml-1 opacity-50;
+  content: '|';
+}
+
+/* Hover / Focus States */
+
+.b-curated:has(a):hover,
+.b-curated:focus-within {
+  @apply bg-mint/50 border-mint;
+}
+
+.b-curated a:focus {
+  text-decoration: underline;
+}
+
+.b-curated:focus-within {
+  @apply outline-4 outline-forest border-forest;
+}
+
+.b-curated:focus-within :focus-visible {
+  @apply outline-transparent;
+}

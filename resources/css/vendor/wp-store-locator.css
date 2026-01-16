@@ -1,0 +1,116 @@
+/**
+ * =========================================================
+ * WP Store Locator / Vendor Overrides
+ * ---------------------------------------------------------
+ * @link https://www.gravityhelp.com/documentation/article/basic-structure
+ * @link https://www.gravityhelp.com/documentation/article/css-targeting-samples
+ * =========================================================
+**/
+
+#wpsl-wrap {
+  @apply mb-3! pb-6;
+  @apply border-b border-blue/50;
+  @apply overflow-visible;
+
+  @variant md {
+    @apply mb-0! pb-4;
+  }
+}
+
+/* Search Bar */
+
+.wpsl-search {
+  @apply m-0 my-4! p-0 pb-4 w-full;
+  @apply bg-transparent;
+  @apply border-b border-blue/50;
+
+  form {
+    @apply flex flex-col pb-3! gap-6;
+
+    @variant sm {
+      @apply flex-row flex-wrap;
+    }
+  }
+
+  form > div {
+    @apply flex! m-0! p-0!;
+  }
+
+  form > div > div {
+    @apply float-none!;
+    @apply flex! items-center h-full m-0!;
+  }
+
+  label {
+    @apply float-none! self-center m-0! mr-3! w-auto!;
+    @apply font-bold text-blue;
+  }
+
+  input,
+  select {
+    @apply bg-white! border-blue! rounded-none!;
+  }
+
+  #wpsl-search-btn {
+    @apply m-0 px-8;
+    @apply bg-none bg-blue! text-white border-0;
+    @apply text-base font-bold uppercase! tracking-wider;
+  }
+
+  #wpsl-search-wrap .wpsl-input {
+    @apply w-auto!;
+  }
+}
+
+/* Map */
+
+#wpsl-gmap {
+  @variant md {
+    width: 68.5%;
+  }
+}
+
+/* Listing */
+
+#wpsl-wrap #wpsl-result-list {
+  @variant md {
+    margin-right: 1.5%;
+    width: 30%;
+  }
+
+  #wpsl-stores {
+    @media (width < 768px) {
+      @apply h-auto!;
+    }
+  }
+
+  li {
+    @apply pl-0 py-4 border-0;
+  }
+
+  li:first-child {
+    @apply pt-1;
+  }
+
+  li:not(:first-child) {
+    @apply border-t border-solid border-blue/50;
+  }
+
+  strong {
+    @apply text-xl;
+  }
+
+  a {
+    @apply text-blue no-underline;
+
+    &:is(:hover, :focus) {
+      @apply underline;
+    }
+  }
+}
+
+/* Hover / Focus States */
+
+#wpsl-wrap #wpsl-result-list a:is(:hover, :focus) {
+  @apply underline;
+}

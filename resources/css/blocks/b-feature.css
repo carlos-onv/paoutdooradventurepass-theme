@@ -1,0 +1,56 @@
+/**
+ * =========================================================
+ * Feature Block
+ * =========================================================
+**/
+
+.b-feature {
+  --side-width: --spacing(12);
+  @apply flex items-start gap-6;
+
+  @variant lg {
+    --side-width: --spacing(15);
+    --content-min-width: 75%;
+  }
+
+  @variant xl {
+    --side-width: --spacing(18);
+  }
+}
+
+.b-feature__icon {
+  @apply grow-0! h-auto;
+  @apply fill-green;
+}
+
+.b-feature__text {
+  @apply flex flex-col gap-2.5;
+}
+
+.b-feature__title {
+  @apply m-0!;
+  @apply text-xl/[1.2] text-pretty text-white;
+
+  @variant lg {
+    @apply text-2xl;
+  }
+}
+
+.b-feature__summary {
+  @apply mt-0;
+}
+
+.b-feature__action {
+  @apply text-yellow font-semibold;
+
+  &::after {
+    content: '>';
+  }
+}
+
+/* In Sidebar */
+
+.l-sidebar .b-feature__icon {
+  @apply -mb-1;
+  flex-basis: 64px;
+}

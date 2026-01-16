@@ -1,0 +1,36 @@
+/**
+ * =========================================================
+ * Base Layout
+ * =========================================================
+**/
+
+.l-app {
+  @apply grid my-0 mx-auto min-w-xs min-h-screen;
+  grid-template-areas:
+    'header'
+    'body'
+    'footer';
+  grid-template-rows: auto 1fr auto;
+
+  .admin-bar & {
+    @variant wp {
+      min-height: calc(100vh - var(--admin-bar-height));
+    }
+  }
+}
+
+.l-app__header {
+  grid-area: header;
+}
+
+.l-app__body {
+  grid-area: body;
+
+  @variant xs {
+    @apply p-6 pb-0;
+  }
+}
+
+.l-app__footer {
+  grid-area: footer;
+}

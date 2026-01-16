@@ -1,0 +1,20 @@
+/**
+ * =========================================================
+ * Reduced Motion Media
+ * =========================================================
+**/
+
+@media (prefers-reduced-motion) {
+  * {
+    transition-property: none !important;
+  }
+}
+
+/* Suspend transitions */
+.no-anim {
+  *,
+  ::before,
+  ::after {
+    transition-property: none !important;
+  }
+}

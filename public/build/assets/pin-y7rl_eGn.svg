@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" viewBox="0 0 67 82.8">
+  <defs>
+    <style>
+      .icon--pin {
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 5px;
+      }
+    </style>
+  </defs>
+  <path class="icon--pin" d="M33.5,2.6c-17.2,0-31,14-31,31.1,0,7.4,1.6,12.2,5.8,17.5l25.2,29.2,25.2-29.2c4.3-5.3,5.8-10.1,5.8-17.5,0-17.2-13.8-31.1-31-31.1ZM45.1,33.7c0,6.4-5.2,11.6-11.6,11.6s-11.6-5.2-11.6-11.6,5.2-11.6,11.6-11.6,11.6,5.2,11.6,11.6Z"/>
+</svg>

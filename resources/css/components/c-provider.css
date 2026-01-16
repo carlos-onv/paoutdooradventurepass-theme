@@ -1,0 +1,85 @@
+/**
+ * =========================================================
+ * Provider [Card] Component
+ * =========================================================
+**/
+
+.c-provider {
+  @apply flex min-h-[160px];
+  @apply border border-neutral-400 rounded;
+  @apply overflow-hidden;
+  @apply transition;
+}
+
+.c-provider__media {
+  @apply w-1/3 max-w-[160px] max-h-[160px];
+  @apply bg-neutral-200;
+  @apply overflow-hidden;
+}
+
+.c-provider__image {
+  @apply size-full object-cover;
+  @apply transition duration-75;
+}
+
+.c-provider__text {
+  @apply flex flex-1 flex-col gap-1.5 p-4;
+}
+
+.c-provider__name {
+  @apply text-base/[1.1] text-forest;
+}
+
+.c-provider__summary {
+  @apply text-base/[1.1];
+}
+
+.c-provider .p-activities {
+  @apply mt-auto gap-2;
+}
+
+.c-provider .p-activities__icon {
+  @apply h-7;
+}
+
+/* One Result */
+
+.c-provider:first-child:last-child {
+  @variant md {
+    @apply max-w-2/3 mx-auto;
+  }
+
+  @variant xl {
+    @apply max-w-1/2;
+  }
+}
+
+/* Hover / Focus States */
+
+.c-provider:has(a):hover,
+.c-provider:focus-within {
+  @apply bg-mint/50 border-mint;
+}
+
+.c-provider a:focus {
+  text-decoration: underline;
+}
+
+.c-provider:focus-within {
+  @apply outline-4 outline-blue;
+}
+
+.c-provider:focus-within :focus-visible {
+  @apply outline-transparent;
+}
+
+/* Collections */
+
+.c-providers {
+  --width: 480px;
+  width: calc(100vw - --spacing(12));
+
+  @variant xs {
+    width: calc(100vw - --spacing(24));
+  }
+}

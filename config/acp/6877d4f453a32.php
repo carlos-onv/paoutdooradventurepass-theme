@@ -1,0 +1,136 @@
+<?php
+
+return array (
+  'version' => '6.4.20',
+  'list_screen' => 
+  array (
+    'title' => '',
+    'type' => 'wp-media',
+    'id' => '6877d4f453a32',
+    'updated' => 1752683764,
+    'columns' => 
+    array (
+      'title' => 
+      array (
+        'type' => 'title',
+        'label' => 'File',
+        'width' => '',
+        'width_unit' => '%',
+        'export' => 'on',
+        'sort' => 'on',
+        'edit' => 'on',
+        'bulk_edit' => 'on',
+        'search' => 'on',
+        'filter' => 'off',
+        'filter_label' => '',
+        'name' => 'title',
+      ),
+      'taxonomy-attachment_category' => 
+      array (
+        'type' => 'taxonomy-attachment_category',
+        'label' => 'Categories',
+        'width' => '',
+        'width_unit' => '%',
+        'edit' => 'on',
+        'enable_term_creation' => 'off',
+        'export' => 'on',
+        'sort' => 'on',
+        'bulk_edit' => 'on',
+        'search' => 'on',
+        'filter' => 'off',
+        'filter_label' => '',
+        'name' => 'taxonomy-attachment_category',
+      ),
+      'taxonomy-attachment_tag' => 
+      array (
+        'type' => 'taxonomy-attachment_tag',
+        'label' => 'Tags',
+        'width' => '',
+        'width_unit' => '%',
+        'edit' => 'on',
+        'enable_term_creation' => 'off',
+        'export' => 'on',
+        'sort' => 'on',
+        'bulk_edit' => 'on',
+        'search' => 'on',
+        'filter' => 'off',
+        'filter_label' => '',
+        'name' => 'taxonomy-attachment_tag',
+      ),
+      'parent' => 
+      array (
+        'type' => 'parent',
+        'label' => 'Uploaded to',
+        'width' => '15',
+        'width_unit' => '%',
+        'export' => 'on',
+        'sort' => 'on',
+        'search' => 'on',
+        'filter' => 'off',
+        'filter_label' => '',
+        'name' => 'parent',
+      ),
+      'author' => 
+      array (
+        'type' => 'author',
+        'label' => 'Author',
+        'width' => '10',
+        'width_unit' => '%',
+        'export' => 'on',
+        'sort' => 'on',
+        'edit' => 'on',
+        'bulk_edit' => 'on',
+        'search' => 'on',
+        'filter' => 'off',
+        'filter_label' => '',
+        'name' => 'author',
+      ),
+      'date' => 
+      array (
+        'type' => 'date',
+        'label' => 'Date',
+        'width' => '10',
+        'width_unit' => '%',
+        'filter' => 'off',
+        'filter_label' => '',
+        'filter_format' => '',
+        'export' => 'on',
+        'sort' => 'on',
+        'edit' => 'on',
+        'bulk_edit' => 'on',
+        'search' => 'on',
+        'name' => 'date',
+      ),
+    ),
+    'settings' => 
+    array (
+      'roles' => 
+      array (
+      ),
+      'users' => 
+      array (
+      ),
+      'sorting' => '0',
+      'sorting_order' => 'asc',
+      'hide_inline_edit' => 'off',
+      'hide_bulk_edit' => 'off',
+      'hide_bulk_delete' => 'off',
+      'hide_smart_filters' => 'off',
+      'hide_segments' => 'off',
+      'hide_export' => 'off',
+      'hide_conditional_formatting' => 'off',
+      'resize_columns' => 'off',
+      'column_order' => 'off',
+      'hide_filters' => 'off',
+      'hide_filter_media_type' => 'off',
+      'hide_filter_post_date' => 'off',
+      'hide_search' => 'off',
+      'hide_bulk_actions' => 'off',
+      'hide_row_actions' => 'off',
+      'horizontal_scrolling' => 'off',
+      'primary_column' => '',
+      'filter_segment' => '',
+      'wrapping' => 'wrap',
+    ),
+  ),
+);

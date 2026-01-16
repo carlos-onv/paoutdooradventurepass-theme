@@ -1,0 +1,47 @@
+/**
+ * =========================================================
+ * WordPress / Vendor Overrides
+ * ---------------------------------------------------------
+ * @link https://make.wordpress.org/themes/handbook/review/required/theme-check-plugin/#styles
+ * =========================================================
+**/
+
+.sticky,
+.bypostauthor,
+.alignleft,
+.alignright,
+.aligncenter,
+.wp-caption,
+.wp-caption-text,
+.gallery-caption {
+  /* required by wordpress */
+}
+
+.screen-reader-shortcut {
+  @apply sr-only;
+}
+
+.screen-reader-shortcut:focus {
+  @apply not-sr-only;
+  @apply fixed top-2 left-2;
+  @apply block px-6 py-4 w-auto h-auto;
+  @apply u-uppercased tracking-tighter font-bold;
+  @apply no-underline;
+  @apply bg-neutral-050 text-color-default;
+  @apply shadow-md;
+  z-index: 100000;
+}
+
+.is-layout-flex {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+:where(.is-layout-flex) {
+  gap: 1em;
+}
+
+.is-content-justification-center {
+  @apply justify-center;
+}

@@ -1,0 +1,31 @@
+/**
+ * =========================================================
+ * Layout > Body > Content
+ * =========================================================
+**/
+
+.l-content { /* .o-prose */
+  @apply flow-root;
+  @apply outline-none!;
+
+  /* hide empty paragraphs */
+  p:empty {
+    @apply hidden;
+  }
+
+  /* Set max-width on non-wide/full aligned children: */
+  > :not(
+    [class*=" align"],
+    [class^="align"],
+    [class*=" o-align"],
+    [class^="o-align"]
+  ) {
+    @apply mx-auto max-w-(--content-width);
+  }
+
+  /* The last full-width block is flush with bottom: */
+  > .alignfull:last-child {
+    @apply -mb-s0;
+    @apply border-b-15 border-white;
+  }
+}

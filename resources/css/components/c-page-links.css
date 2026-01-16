@@ -1,0 +1,76 @@
+/**
+ * =========================================================
+ * Page Links Component
+ * =========================================================
+**/
+
+.c-page-links {
+  --spacer: var(--s-4);
+  @apply flex flex-col;
+
+  @variant xs {
+    @apply flex-row;
+  }
+}
+
+.c-page-links__go {
+  @apply block my-4;
+
+  @variant xs {
+    @apply flex flex-col m-0 p-(--spacer) w-1/2;
+  }
+}
+
+.c-page-links__label {
+  @apply mb-1;
+  @apply text-sm u-uppercased font-text font-bold;
+}
+
+.c-page-links__link {
+  @apply block;
+  @apply text-base;
+  @apply no-underline;
+  @apply transition-colors;
+  @apply text-balance;
+
+  &:is(:hover, :focus) {
+    @apply text-forest;
+    @apply underline underline-offset-2;
+  }
+}
+
+.c-page-links__go--prev {
+  @variant xs {
+    @apply pl-0 text-right;
+  }
+
+  .c-page-links__label::before {
+    @variant xs {
+      content: '\2190';
+    }
+  }
+}
+
+.c-page-links__go--next {
+  @variant xs {
+    @apply text-left;
+    @apply border-l border-color-edge;
+  }
+
+  .c-page-links__label::after {
+    @variant xs {
+      content: '\2192';
+    }
+  }
+}
+
+/* In Suppliment */
+
+.c-supplement .c-page-links {
+  --spacer: calc(var(--supplement-gap) * 1.5);
+  @apply -mt-(--supplement-gap);
+}
+
+.c-supplement:has(.c-page-links) {
+  @apply mt-s1;
+}

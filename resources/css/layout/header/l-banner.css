@@ -1,0 +1,20 @@
+/**
+ * =========================================================
+ * Layout > Header > Banner
+ * =========================================================
+**/
+
+.l-banner--header {
+  @apply -mx-6 px-6 py-2.5;
+  @apply bg-sky text-blue text-center;
+  @apply font-display text-xs tracking-normal text-balance;
+
+  @variant sm { @apply text-p; }
+  @variant md { @apply text-xs; }
+  @variant lg { @apply text-sm; }
+  @variant xl { @apply text-p; }
+
+  @variant xl {
+    @apply py-2;
+  }
+}

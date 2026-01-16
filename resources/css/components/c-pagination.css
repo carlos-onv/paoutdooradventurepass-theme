@@ -1,0 +1,43 @@
+/**
+ * =========================================================
+ * Pagination Component
+ * =========================================================
+**/
+
+.c-pagination {
+  --size: --spacing(8);
+  --gap: --spacing(2);
+
+  @apply flex items-center my-s-1;
+  @apply u-uppercased text-sm font-text;
+}
+
+.c-pagination__list {
+  @apply flex flex-wrap gap-(--gap);
+}
+
+.c-pagination__link {
+  @apply flex-center px-2 min-w-(--size) h-(--size);
+  @apply bg-sky/30;
+  @apply rounded-sm;
+  @apply transition-colors select-none;
+}
+
+.c-pagination__link--prev,
+.c-pagination__link--next {
+  min-width: calc(var(--size) * 2 + var(--gap));
+}
+
+.c-pagination__link--page.is-current {
+  @apply bg-sky;
+}
+
+.c-pagination__gap {
+  @apply flex-center px-1 h-(--size);
+}
+
+/* Hover / Focus States */
+
+.c-pagination__link:not(.is-current):is(:hover, :focus) {
+  @apply bg-yellow;
+}

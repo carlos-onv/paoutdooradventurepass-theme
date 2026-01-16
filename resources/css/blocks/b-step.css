@@ -1,0 +1,83 @@
+/**
+ * =========================================================
+ * Step Block
+ * =========================================================
+**/
+
+.b-step__wrap { /* .o-wrap */
+  @apply relative;
+}
+
+.b-step__content {
+  @apply flex-center flex-col mx-auto pt-s-1 pb-s0 px-6;
+  @apply max-w-(--content-width);
+
+  @variant xs {
+    @apply px-12;
+  }
+}
+
+.b-step__number {
+  @apply mb-4 size-22;
+}
+
+.b-step .wp-block-heading {
+  @apply mb-4;
+  @apply text-balance;
+  @apply text-forest;
+}
+
+.b-step p {
+  @apply mx-auto;
+  @apply text-lg font-semibold;
+  @apply text-balance;
+  max-width: 50ch;
+}
+
+.b-step__icon {
+  @apply hidden;
+
+  @variant lg {
+    @apply absolute top-3 -z-1;
+    @apply block;
+    @apply fill-neutral-200/75;
+  }
+}
+
+/* Steps */
+
+.b-step--1 {
+  .b-step__icon {
+    @apply right-[7.5%] w-60;
+  }
+}
+
+.b-step--2 {
+  .b-step__icon {
+    @apply left-[7.5%] w-72;
+  }
+}
+
+.b-step--3 {
+  margin-block: calc(-1 * var(--block-margin)) !important;
+
+  @variant xs {
+    max-width: calc(100vw - --spacing(12));
+  }
+
+  .b-step__wrap {
+    @apply py-s1;
+    @apply bg-contain;
+    background-image: url("../../images/activities.png");
+    min-height: 480px;
+  }
+
+  .b-step__content {
+    @apply flex-center flex-col mx-auto pt-s-1 pb-s0;
+    @apply max-w-(--content-width);
+    background: radial-gradient(
+      rgb(255 255 255 / 90%) 25%,
+      rgb(255 255 255 / 0%) 100%
+    );
+  }
+}

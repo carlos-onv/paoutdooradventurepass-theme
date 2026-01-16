@@ -1,0 +1,27 @@
+{
+  "name": "paoa",
+  "private": true,
+  "browserslist": [
+    "extends @roots/browserslist-config"
+  ],
+  "engines": {
+    "node": ">=24"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite"
+  },
+  "devDependencies": {
+    "@roots/vite-plugin": "^1.2.3",
+    "@tailwindcss/vite": "^4.1.18",
+    "laravel-vite-plugin": "^2.0.1",
+    "tailwindcss": "^4.1.18",
+    "vite": "^7.3.1"
+  },
+  "dependencies": {
+    "@fancyapps/ui": "^6.1.7",
+    "debounce": "^3.0.0",
+    "wp-admin-scheme-oklch": "^0.1.0"
+  }
+}

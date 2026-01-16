@@ -1,0 +1,1 @@
+function l(){const c=document.querySelector(".js-sun__container"),n=document.querySelector(".js-sun");function e(){const r=c.getBoundingClientRect(),o=window.innerHeight,i=n.offsetHeight,a=r.bottom,m=o*.75,s=o;let t=(s-a)/(s-m);t=Math.min(Math.max(t,0),1);const u=i/-3.5*t;n.style.transform=`translate(-50%, ${u}px)`,requestAnimationFrame(e)}requestAnimationFrame(e)}l();

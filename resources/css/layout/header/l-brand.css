@@ -1,0 +1,38 @@
+/**
+ * =========================================================
+ * Layout > Header > Brand / Logo
+ * =========================================================
+**/
+
+.l-brand--header {
+  @variant xm {
+    @apply -ml-2 -rotate-8;
+  }
+
+  @variant xl {
+    @apply -translate-y-0.5;
+  }
+
+  @variant 1x {
+    @apply pl-0 -ml-10;
+  }
+
+  .l-brand__link {
+    @apply inline-block rounded;
+  }
+
+  .l-brand__logo {
+    @apply w-42;
+
+    @variant xl {
+      @apply w-[215px];
+    }
+  }
+
+  /* Keyboard Focus States */
+
+  .l-brand__link:focus-visible {
+    @apply outline-yellow outline-offset-4;
+    @apply bg-white;
+  }
+}
